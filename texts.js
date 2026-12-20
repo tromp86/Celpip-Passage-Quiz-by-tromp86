@@ -13,549 +13,766 @@
 const TEXTS = [
 {
   id: "t1",
-  title: "A Request for Flexible Parking Arrangements",
-  body: `To: Building Management
-From: Sarah Mitchell
-Subject: Request for a Temporary Change to Parking Arrangements
+  title: "Invitation: Annual Volunteer Appreciation Dinner",
+  body: `Subject: Invitation: Annual Volunteer Appreciation Dinner
 
-Dear Mr. Collins,
+Dear Maya,
 
-I am writing regarding the parking arrangements at Riverside Office Centre, where I have rented an office on the third floor for the past two years. Until recently, I have been satisfied with the facilities and the services provided by the building management. However, a change in my working arrangements has created a difficulty that I hope you can help me resolve.
+As another busy year at the Green Valley Community Centre wraps up, I wanted to drop you a quick note to thank you for everything you’ve done over the past twelve months. Stepping up to coordinate our weekend food drives—especially during the winter rush—and taking new volunteers under your wing has made a real impact on families in our neighbourhood.
 
-My company recently introduced a new schedule that requires several employees to attend the office earlier than before. I now need to arrive at approximately 6:45 a.m. three days a week. Unfortunately, the underground parking area is not accessible to tenants until 7:00 a.m. Although this restriction has not caused problems for most people in the building, it means that I have to leave my vehicle in the outdoor visitor parking area and move it later in the morning.
+To show our appreciation, we’re hosting our Annual Volunteer Appreciation Dinner on Saturday, January 23, at 6:00 PM at Maple Hall (420 Oak Avenue). Bistro Verde will be catering a three-course meal with vegetarian and gluten-free choices available. Afterward, we’ll hold a brief awards presentation, followed by live acoustic music.
 
-I understand that the underground parking system is designed to prevent unauthorized access and that the building has security procedures that must be followed. I am not asking for the general opening hours to be changed. Instead, I would like to know whether it would be possible to receive temporary early access to my assigned parking space.
+You’re welcome to bring one guest along. Could you please get back to me by January 12 to let me know if you can make it, whether you’ll be bringing someone, and if either of you has any dietary restrictions? That way, I can give the caterer an accurate headcount.
 
-There is another reason why this arrangement would be helpful. During the winter months, leaving my vehicle outside for extended periods can create additional difficulties, particularly when temperatures are very low. I also carry equipment for client meetings, and having to transfer it between parking areas is inconvenient.
+Thanks again for being such a dependable part of the centre. I really hope to see you there!
 
-My current parking agreement expires at the end of December. I would be willing to pay a reasonable additional fee if early access requires a change to my existing agreement. Alternatively, if individual early access cannot be arranged, I would appreciate being placed on a waiting list for one of the parking spaces near the main entrance, where access is available throughout the day.
+Warm regards,
+David Miller
+Volunteer Coordinator
+Green Valley Community Centre
 
-I would also like to clarify whether the building plans to introduce any changes to its parking policy in the new year. If a permanent adjustment is being considered, I would prefer to discuss that option before renewing my agreement.
+---
 
-I realize that security and fairness to other tenants are important considerations. I would therefore be happy to provide my vehicle registration details or complete any additional paperwork required. I would appreciate it if you could let me know what options are available and whether a temporary arrangement could begin next month.
+Reply Email (Questions 7–11)
+Subject: Re: Invitation: Annual Volunteer Appreciation Dinner
 
-Thank you for taking the time to consider my request. I look forward to hearing from you.
+Hi David,
 
-Kind regards,
-Sarah Mitchell`,
+Thanks so much for the lovely note and the invitation! Working with the food drive crew has been such a (7) ______ experience this year, and it’s wonderful to see the centre recognize everyone’s hard work.
+
+Count me in for the dinner on January 23! I’ll be bringing my husband, Mark, with me. (8) ______, I’m a vegetarian, while Mark doesn’t have any allergies or special dietary needs.
+
+Also, if you could use an (9) ______ with setting up the tables or welcoming people at the door, I’d be glad to (10) ______ an hour early—just say the word.
+
+I’m really (11) ______ seeing the whole team and celebrating together.
+
+Best,
+Maya Patel`,
   questions: [
     {
-      q: "Why is Sarah writing to the building manager?",
+      q: "1. What is the main purpose of David’s email?",
       options: [
-        "To report damage to the underground parking area",
-        "To request permission to access parking earlier in the morning",
-        "To complain about the monthly parking fee",
-        "To cancel her current parking agreement"
+        "To recruit volunteers for the upcoming winter food drive",
+        "To invite Maya to an appreciation event and request her RSVP",
+        "To ask Maya to help cater the annual community dinner",
+        "To introduce a new volunteer coordinator to the team"
       ],
       correct: 1
     },
     {
-      q: "What has recently changed in Sarah's workplace?",
+      q: "2. According to the email, what did Maya do this year?",
       options: [
-        "Employees are expected to work from home more often",
-        "The company has moved to a different office building",
-        "Some employees must now arrive earlier",
-        "The company has reduced the number of working days"
+        "She donated money to Maple Hall",
+        "She hired Bistro Verde for community events",
+        "She organized weekend food drives and trained newcomers",
+        "She performed live acoustic music at the centre"
       ],
       correct: 2
     },
     {
-      q: "Why does Sarah currently use the outdoor visitor parking area?",
+      q: "3. What will happen after the meal?",
       options: [
-        "Her assigned parking space is being repaired",
-        "She has not yet received a permanent parking permit",
-        "The underground parking area opens after she arrives",
-        "Visitor parking is less expensive than underground parking"
+        "Guests will participate in a weekend food drive",
+        "New volunteers will sign up for the next year",
+        "There will be an awards ceremony and live music",
+        "Bistro Verde will give a cooking demonstration"
       ],
       correct: 2
     },
     {
-      q: "What does Sarah mean when she says she is not asking for the general opening hours to be changed?",
+      q: "4. Why does David ask Maya to reply by January 12?",
       options: [
-        "She wants an individual exception rather than a building-wide policy change",
-        "She believes the parking area should close earlier",
-        "She no longer needs access to underground parking",
-        "She wants all tenants to receive different parking spaces"
+        "To reserve tickets for the acoustic concert",
+        "To finalize the guest count and meal requirements for the caterer",
+        "To decide whether the event should be moved to a larger hall",
+        "To collect volunteer feedback before the awards presentation"
+      ],
+      correct: 1
+    },
+    {
+      q: "5. Which statement about guests is TRUE?",
+      options: [
+        "Volunteers may invite up to two family members",
+        "Guests must pay separately for the three-course meal",
+        "Only vegetarian guests are allowed to attend",
+        "Each volunteer is allowed to bring one guest"
+      ],
+      correct: 3
+    },
+    {
+      q: "6. The phrase \"taking new volunteers under your wing\" in paragraph 1 is closest in meaning to:",
+      options: [
+        "Guiding and supporting new volunteers",
+        "Checking new volunteers’ attendance",
+        "Replacing experienced volunteers",
+        "Giving new volunteers strict deadlines"
       ],
       correct: 0
     },
     {
-      q: "Which of the following is an additional reason Sarah prefers underground parking?",
+      q: "7. Working with the food drive crew has been such a (7) ______ experience this year...",
       options: [
-        "She frequently needs to charge her vehicle",
-        "She wants to avoid carrying equipment between parking areas",
-        "Her vehicle is too large for outdoor spaces",
-        "She regularly transports other tenants to work"
+        "exhausting",
+        "rewarding",
+        "temporary",
+        "confusing"
       ],
       correct: 1
     },
     {
-      q: "What does the phrase 'a reasonable additional fee' suggest about Sarah?",
+      q: "8. (8) ______, I’m a vegetarian, while Mark doesn’t have any allergies or special dietary needs.",
       options: [
-        "She expects the building to provide the service without charge",
-        "She is prepared to pay more if the request can be accommodated",
-        "She believes her current parking agreement is unfair",
-        "She wants to negotiate a lower monthly parking rate"
+        "For example",
+        "However",
+        "Regarding the menu",
+        "In contrast"
       ],
-      correct: 1
+      correct: 2
     },
     {
-      q: "What alternative does Sarah suggest if early underground access is unavailable?",
+      q: "9. Also, if you could use an (9) ______ with setting up the tables or welcoming people at the door...",
       options: [
-        "Using a parking space near the main entrance",
-        "Receiving a refund for her current parking agreement",
-        "Sharing another tenant's assigned parking space",
-        "Parking in a nearby shopping centre"
+        "extra pair of hands",
+        "empty seat",
+        "extra hour",
+        "open invitation"
       ],
       correct: 0
     },
     {
-      q: "Why does Sarah mention that her parking agreement expires at the end of December?",
+      q: "10. ...I’d be glad to (10) ______ an hour early—just say the word.",
       options: [
-        "To explain why she cannot continue working in the building",
-        "To indicate that she wants to discuss possible changes before renewing it",
-        "To request an immediate refund of her parking payments",
-        "To inform the manager that she has already found another parking space"
+        "put off",
+        "drop by",
+        "turn down",
+        "give up"
       ],
       correct: 1
     },
     {
-      q: "What can be inferred about Sarah's attitude toward building management?",
+      q: "11. I’m really (11) ______ seeing the whole team and celebrating together.",
       options: [
-        "She is strongly dissatisfied and intends to take legal action",
-        "She is generally cooperative and willing to consider different solutions",
-        "She believes management has deliberately ignored her needs",
-        "She is unwilling to follow the building's security procedures"
+        "looking forward to",
+        "responsible for",
+        "worried about",
+        "tired of"
       ],
-      correct: 1
-    },
-    {
-      q: "What is Sarah mainly hoping to achieve through this email?",
-      options: [
-        "To have the building's entire parking system replaced",
-        "To obtain a more convenient parking arrangement that suits her new schedule",
-        "To convince management to reduce parking fees for all tenants",
-        "To request permission to use visitor parking permanently"
-      ],
-      correct: 1
+      correct: 0
     }
   ]
 },
 {
   id: "t2",
-  title: "A Complaint About a Delayed Furniture Delivery",
-  body: `To: Customer Service Department
-Subject: Delay and Problems with My Furniture Delivery
+  title: "Flexible Work Schedule Request",
+  body: `Subject: Flexible Work Schedule Request
 
-Dear Customer Service Team,
+Dear Sarah,
 
-I am writing regarding an order I placed with your company on October 14. I purchased a dining table and four matching chairs from your online store after visiting your showroom earlier that week. At the time of purchase, I was informed that the furniture would be delivered within ten business days. Since I was planning to have guests visiting at the end of October, I specifically asked the sales representative whether this delivery estimate was reliable. I was assured that the items were in stock and that there should be no difficulty meeting the promised date.
+I hope your week is off to a good start. I’m writing to request a temporary change to my work schedule starting Monday, February 1, through the end of May.
 
-Unfortunately, the delivery did not take place as scheduled. On the expected delivery day, I received a text message explaining that the shipment had been delayed because of an unexpected problem at the distribution centre. Although I understand that occasional delays can happen, I was disappointed that nobody contacted me until the afternoon of the delivery date. I had arranged to take time off work, so the late notification meant that I had lost several hours of my personal time unnecessarily.
+My spouse’s shift at the hospital was recently adjusted, so we need to rethink our morning routine to manage school drop-offs for our kids. Because of that, I’d like to shift my hours by one hour: instead of working 8:30 AM to 4:30 PM, I’m proposing 9:30 AM to 5:30 PM, Monday to Friday. My total weekly hours would stay the same at 40 hours.
 
-After contacting your customer service department, I was told that the furniture would arrive the following week. I accepted this revised arrangement because I still wanted the original products. However, the second delivery attempt was also unsuccessful. This time, the driver arrived with the dining table but without the four chairs. According to the delivery staff, the chairs had been sent to a different warehouse by mistake and would need to be delivered separately.
+I’ve given some thought to making sure this doesn’t disrupt the team’s workflow. Most of our morning client calls are scheduled after 10:00 AM, so I’d still be available for all of them. For anything urgent that comes in between 8:30 and 9:30 AM, Tom has generously offered to flag it for me. In return, I can cover late-afternoon inquiries from our West Coast clients during that extra hour from 4:30 to 5:30 PM.
 
-What made the situation more frustrating was the lack of clear information. The driver could not tell me when the remaining items would arrive, and the customer service representative I spoke with later was unable to provide a definite date. I was simply advised to wait for another notification. By that point, I had already postponed my plans with friends, and I was becoming increasingly concerned that the order would not be completed for several more weeks.
+Please let me know if this setup works for the department, or if you’d prefer to touch base briefly in person to go over the details.
 
-I would like to point out that I have previously purchased several products from your company and have generally been satisfied with the quality and service. For this reason, I am hoping that this experience is an exception rather than a reflection of your usual standards. I am not requesting a full refund because I still intend to keep the dining set. However, I believe some form of compensation would be reasonable given the repeated inconvenience.
+Thanks so much for your time and understanding.
 
-I would appreciate it if you could arrange delivery of the missing chairs within the next five business days and confirm the exact delivery date in advance. In addition, I would like to request a partial refund of the delivery fee or a store credit that could be used toward a future purchase. I believe either option would be a fair way to recognize the inconvenience caused.
+Best regards,
+Daniel Brooks
+Project Coordinator
 
-Please respond by email with an update on the outstanding items and information about how you intend to resolve this matter. I would prefer to settle the issue directly with your company rather than having to submit a formal complaint through another channel.
+---
 
-Thank you for your attention. I look forward to receiving your response.
+Reply Email (Questions 7–11)
+Subject: Re: Flexible Work Schedule Request
 
-Kind regards,
-Michael Turner`,
+Hi Daniel,
+
+Thanks for giving me plenty of notice and clearly laying out how this change will fit with the team’s needs.
+
+I’m happy to approve the 9:30 AM to 5:30 PM schedule on a (7) ______ starting February 1. Actually, having someone around until 5:30 PM will be a big (8) ______ for our West Coast clients.
+
+To keep things running smoothly, please update your email signature and the shared team calendar before the end of January, and stay in touch with Tom regarding morning (9) ______. Let’s check in during the first week of March to see how it’s going and confirm the setup for the (10) ______ of the spring.
+
+If anything comes up before then, feel free to (11) ______ my office.
+
+Best regards,
+Sarah Jenkins
+Operations Manager`,
   questions: [
     {
-      q: "Why did Michael specifically ask the sales representative about the delivery estimate?",
+      q: "1. Why is Daniel writing to Sarah?",
       options: [
-        "He wanted to compare delivery prices with another retailer.",
-        "He needed the furniture before guests arrived at the end of October.",
-        "He was planning to cancel his order if delivery was not free.",
-        "He wanted to arrange a different delivery address."
+        "To ask for fewer weekly hours until the end of May",
+        "To request a temporary shift in his daily start and end times",
+        "To inform her that he is leaving the company in February",
+        "To complain about his spouse’s hospital schedule"
       ],
       correct: 1
     },
     {
-      q: "The word 'reliable' in the first paragraph is closest in meaning to:",
+      q: "2. What caused Daniel to make this request?",
       options: [
-        "Dependable",
-        "Affordable",
-        "Flexible",
-        "Convenient"
-      ],
-      correct: 0
-    },
-    {
-      q: "What was one consequence of the first delivery delay?",
-      options: [
-        "Michael had to pay an additional warehouse fee.",
-        "The company cancelled his entire order.",
-        "Michael wasted time he had arranged to take off work.",
-        "His guests refused to visit his home."
+        "His children are starting at a new school further away",
+        "He wants to avoid taking morning client calls",
+        "His spouse’s work hours changed, affecting school drop-offs",
+        "Tom asked to switch shifts with him for the spring"
       ],
       correct: 2
     },
     {
-      q: "Why did Michael initially agree to the revised delivery arrangement?",
+      q: "3. How will Daniel’s weekly workload change if his request is approved?",
       options: [
-        "He was offered a free replacement dining set.",
-        "He still wanted to receive the furniture he had originally selected.",
-        "He was told that the chairs would be delivered immediately.",
-        "He no longer needed the furniture before the end of October."
-      ],
-      correct: 1
-    },
-    {
-      q: "The word 'unsuccessful' in the third paragraph most nearly means:",
-      options: [
-        "Unexpected",
-        "Incomplete or not properly accomplished",
-        "Expensive to arrange",
-        "Difficult to understand"
-      ],
-      correct: 1
-    },
-    {
-      q: "What does the phrase 'By that point' in the fourth paragraph refer to?",
-      options: [
-        "When Michael first visited the showroom",
-        "When he received confirmation of his original order",
-        "After the second delivery attempt and his unsuccessful efforts to obtain a definite date",
-        "When the driver first contacted the warehouse"
-      ],
-      correct: 2
-    },
-    {
-      q: "What can be inferred about Michael's previous experience with the company?",
-      options: [
-        "He has generally had positive experiences with its products and services.",
-        "He has frequently complained about its delivery department.",
-        "He has never purchased furniture from the company before.",
-        "He prefers shopping in the showroom rather than online."
-      ],
-      correct: 0
-    },
-    {
-      q: "What does Michael mean by saying he wants to resolve the issue 'directly with your company'?",
-      options: [
-        "He wants to contact the furniture manufacturer instead.",
-        "He intends to visit the distribution centre personally.",
-        "He would prefer to reach an agreement without submitting an external formal complaint.",
-        "He wants to cancel his order through his bank."
-      ],
-      correct: 2
-    },
-    {
-      q: "Which of the following best describes the compensation Michael is requesting?",
-      options: [
-        "A complete refund and permission to keep all the furniture",
-        "A partial refund of the delivery fee or credit toward another purchase",
-        "A free replacement for the dining table and chairs",
-        "A permanent discount on all future orders"
-      ],
-      correct: 1
-    },
-    {
-      q: "What is the main purpose of Michael's email?",
-      options: [
-        "To ask for advice about choosing furniture for his home",
-        "To inform the company that he no longer wants his order",
-        "To praise the delivery staff for handling a difficult situation",
-        "To complain about repeated delivery problems and request a reasonable resolution"
+        "He will work five fewer hours per week",
+        "He will work four longer days instead of five",
+        "He will work extra hours on weekends",
+        "His total hours per week will remain the same"
       ],
       correct: 3
+    },
+    {
+      q: "4. How does Daniel plan to handle urgent emails between 8:30 and 9:30 AM?",
+      options: [
+        "He will respond to them from home before dropping off his kids",
+        "Tom will mark them for Daniel to review later",
+        "They will be forwarded to West Coast staff",
+        "Clients will be asked to call after 10:00 AM"
+      ],
+      correct: 1
+    },
+    {
+      q: "5. What benefit does Daniel mention about working until 5:30 PM?",
+      options: [
+        "He can finish his paperwork in a quiet office",
+        "He can attend more morning meetings",
+        "He can assist West Coast clients later in the afternoon",
+        "He can train new project coordinators"
+      ],
+      correct: 2
+    },
+    {
+      q: "6. The phrase \"touch base briefly\" in paragraph 4 is closest in meaning to:",
+      options: [
+        "Have a quick conversation",
+        "Send a formal written report",
+        "Cancel a scheduled meeting",
+        "Switch departments temporarily"
+      ],
+      correct: 0
+    },
+    {
+      q: "7. I’m happy to approve the 9:30 AM to 5:30 PM schedule on a (7) ______ starting February 1.",
+      options: [
+        "permanent contract",
+        "one-month trial basis",
+        "part-time schedule",
+        "temporary leave"
+      ],
+      correct: 1
+    },
+    {
+      q: "8. Actually, having someone around until 5:30 PM will be a big (8) ______ for our West Coast clients.",
+      options: [
+        "plus",
+        "delay",
+        "risk",
+        "mistake"
+      ],
+      correct: 0
+    },
+    {
+      q: "9. ...and stay in touch with Tom regarding morning (9) ______.",
+      options: [
+        "salaries",
+        "coverage",
+        "vacations",
+        "deadlines"
+      ],
+      correct: 1
+    },
+    {
+      q: "10. ...and confirm the setup for the (10) ______ of the spring.",
+      options: [
+        "beginning",
+        "middle",
+        "rest",
+        "end"
+      ],
+      correct: 2
+    },
+    {
+      q: "11. If anything comes up before then, feel free to (11) ______ my office.",
+      options: [
+        "drop by",
+        "put away",
+        "look into",
+        "turn off"
+      ],
+      correct: 0
     }
   ]
 },
 {
   id: "t3",
-  title: "A Concern About Changes to a Community Course",
-  body: `To: Community Learning Centre
-From: Daniel Foster
-Subject: Concerns Regarding the Evening Photography Course
+  title: "Urgent Maintenance Complaint – Unit 408",
+  body: `Subject: Urgent Maintenance Complaint – Unit 408
 
-Dear Course Coordinator,
+Dear Mr. Henderson,
 
-I am writing about the evening photography course that I registered for in September. When I enrolled, the course description indicated that classes would take place every Tuesday from 6:00 p.m. to 8:00 p.m. at the downtown learning centre. This schedule was one of the main reasons I chose your program, as it allowed me to attend after finishing work.
+I’m writing about an ongoing maintenance issue in my apartment (Unit 408, Maplewood Towers) that still hasn’t been resolved, even though I’ve already called the management office twice.
 
-Last week, I received an email informing students that the remaining classes would be moved to Thursday evenings. The message explained that the instructor had accepted another professional commitment and would no longer be available on Tuesdays. While I understand that unexpected changes can happen, the new schedule creates a serious problem for me.
+Since Tuesday, December 15, the radiator in the main bedroom has been leaking steadily and soaking the carpet near the window. On top of that, the kitchen sink drain is badly clogged and takes nearly twenty minutes to empty. When I first reported these issues on Tuesday, I was told a plumber would be sent within 48 hours, yet no one has shown up or reached out to reschedule.
 
-I work as a supervisor at a local grocery store, and Thursday is normally one of my busiest evenings. My manager has already explained that changing my shift on a regular basis would be difficult because several other employees have fixed schedules. I might be able to attend one or two Thursday classes, but I cannot guarantee that I would be available every week.
+With the freezing temperatures outside, I’m worried that the leak could damage the flooring or lead to mold if left unchecked much longer. I would really appreciate it if you could send a qualified technician to inspect and fix both problems no later than Monday, December 21.
 
-I contacted the instructor to ask whether another group might be available on Tuesdays. She suggested that I speak directly with the administration office because she does not manage class registration. She also mentioned that some students had asked about receiving access to recorded lessons. However, I have not received any confirmation that recordings will actually be provided.
+Please note that I’ll be home all day Saturday. Alternatively, maintenance has my permission to enter with the master key between 9:00 AM and 4:00 PM on Monday, as long as I get advance notice by email or text.
 
-I am particularly concerned because the course includes several practical assignments. We were originally told that students would receive individual feedback during classroom sessions, especially when working with camera settings, lighting, and composition. Watching a recording might help me understand the theory, but it would not necessarily provide the same opportunity to practise with the instructor.
-
-I would like to know whether the centre could offer one of the following arrangements. First, I would be interested in transferring to another photography group that still meets on Tuesdays, even if that means travelling to a different location. If this is not possible, I would appreciate being allowed to complete the course through a combination of recorded lessons and individual practical sessions.
-
-I would prefer not to withdraw from the program, as I have already purchased some of the recommended materials and completed the first three assignments. Nevertheless, if neither option is available, I would like to discuss whether a partial refund could be provided. I understand that the centre may have a policy regarding schedule changes, but I hope that some flexibility can be considered in this situation.
-
-Could you please let me know what alternatives are available before the next scheduled class? I would appreciate receiving a response by Monday, as I need to arrange my work schedule in advance.
-
-Thank you for your assistance.
+Thank you for your prompt attention to this matter.
 
 Sincerely,
-Daniel Foster`,
+Elena Kovalenko
+Tenant, Unit 408
+(403) 555-0192
+
+---
+
+Reply Email (Questions 7–11)
+Subject: Re: Urgent Maintenance Complaint – Unit 408
+
+Dear Ms. Kovalenko,
+
+Thank you for bringing this to my attention, and please accept my sincere apologies for the (7) ______ in handling your repair requests. Because of an unusually high volume of heating calls during this cold snap, our scheduling system accidentally (8) ______ your ticket down the queue.
+
+I have escalated both the leaking radiator and the clogged kitchen sink to (9) ______ status. Our licensed plumber, Mark Evans, is scheduled to stop by your unit on Saturday, December 19, between 1:00 PM and 3:00 PM. He will bring replacement valves and a drain auger so he can tackle both issues in one visit.
+
+Once the leak is fixed, we’ll also have our building caretaker drop off a commercial dehumidifier on Sunday to make sure the bedroom carpet dries thoroughly. If any water damage remains afterward, we’ll cover the cost of a professional carpet cleaning at (10) ______.
+
+Please reply briefly to confirm that tomorrow’s afternoon window works for you, and feel free to call my direct line at (403) 555-0148 if (11) ______.
+
+Best regards,
+Robert Henderson
+Property Manager
+Maplewood Towers`,
   questions: [
     {
-      q: "Why did Daniel originally choose this photography course?",
+      q: "1. Why is Elena writing to Mr. Henderson?",
       options: [
-        "It offered free photography equipment",
-        "Its schedule fitted around his working hours",
-        "It was taught entirely online",
-        "It included guaranteed employment after completion"
+        "To request a new apartment at Maplewood Towers",
+        "To complain about unresolved repair issues in her unit",
+        "To cancel a plumber’s visit scheduled for Saturday",
+        "To ask for permission to install a new radiator"
       ],
       correct: 1
     },
     {
-      q: "What caused the change in the class schedule?",
+      q: "2. According to the email, what happened after Elena’s first report on Tuesday?",
       options: [
-        "The learning centre is renovating its classrooms",
-        "Most students requested a different evening",
-        "The instructor became unavailable on the original day",
-        "The course was combined with another program"
+        "A plumber fixed the sink but left the radiator leaking",
+        "The management office called her to reschedule the visit",
+        "She was promised service within 48 hours, but no one came",
+        "She received a commercial dehumidifier from the caretaker"
       ],
       correct: 2
     },
     {
-      q: "Why would attending classes on Thursdays be difficult for Daniel?",
+      q: "3. What is Elena mainly worried about regarding the leak?",
       options: [
-        "He has another course at the same time",
-        "He usually has additional responsibilities at work that evening",
-        "The learning centre is too far from his workplace",
-        "He is unavailable to work during the afternoon"
+        "Her heating bill will increase during the winter",
+        "The flooring could be ruined or mold might develop",
+        "The kitchen sink will stop draining completely",
+        "Her neighbours below will move out of the building"
       ],
       correct: 1
     },
     {
-      q: "What does the instructor's response indicate?",
+      q: "4. By when does Elena want the repairs completed?",
       options: [
-        "She has the authority to approve refunds",
-        "She is responsible for arranging individual student schedules",
-        "Administrative decisions about registration are handled by another department",
-        "She intends to cancel the photography course"
+        "Tuesday, December 15",
+        "Friday, December 18",
+        "Sunday, December 20",
+        "Monday, December 21"
       ],
-      correct: 2
+      correct: 3
     },
     {
-      q: "Why is Daniel uncertain about relying on recorded lessons?",
+      q: "5. Under what condition can maintenance enter Unit 408 on Monday?",
       options: [
-        "He does not have a suitable computer",
-        "He believes recordings may not provide enough practical instruction",
-        "He has already watched all the available recordings",
-        "He prefers studying photography without an instructor"
-      ],
-      correct: 1
-    },
-    {
-      q: "Which practical topics does Daniel specifically mention?",
-      options: [
-        "Printing photographs and selling camera equipment",
-        "Editing videos and designing websites",
-        "Camera settings, lighting, and composition",
-        "Writing photography advertisements and managing clients"
-      ],
-      correct: 2
-    },
-    {
-      q: "What does Daniel mean by 'a combination of recorded lessons and individual practical sessions'?",
-      options: [
-        "He wants to replace the entire course with private tutoring",
-        "He is suggesting a mixed learning arrangement",
-        "He wants to attend two different courses simultaneously",
-        "He expects the instructor to repeat every lesson twice"
+        "Only if Elena is physically inside the apartment",
+        "Between 9:00 AM and 4:00 PM, if they notify her in advance",
+        "At any time of day without using the master key",
+        "Only after calling her twice to confirm"
       ],
       correct: 1
     },
     {
-      q: "Why does Daniel mention the materials he has already purchased and the assignments he has completed?",
+      q: "6. The phrase \"if left unchecked\" in paragraph 3 is closest in meaning to:",
       options: [
-        "To show that he has already invested time and money in the course",
-        "To request that the centre reimburse his equipment expenses",
-        "To demonstrate that he no longer needs classroom instruction",
-        "To explain why he wants to become the next course instructor"
+        "If not repaired or dealt with",
+        "If reported too early",
+        "If inspected by a tenant",
+        "If cleaned every day"
       ],
       correct: 0
     },
     {
-      q: "What can be inferred about Daniel's preferred solution?",
+      q: "7. ...please accept my sincere apologies for the (7) ______ in handling your repair requests.",
       options: [
-        "He would rather continue studying than immediately withdraw",
-        "He wants to cancel the course regardless of the alternatives",
-        "He expects the centre to change the instructor's professional commitments",
-        "He is mainly interested in receiving compensation"
+        "delay",
+        "refund",
+        "discount",
+        "agreement"
       ],
       correct: 0
     },
     {
-      q: "Why does Daniel ask for a response by Monday?",
+      q: "8. ...our scheduling system accidentally (8) ______ your ticket down the queue.",
       options: [
-        "He needs to submit his final photography assignment",
-        "He must decide whether to purchase another camera",
-        "He needs sufficient notice to organize his work commitments",
-        "He plans to complain to the instructor's employer"
+        "lifted",
+        "pushed",
+        "signed",
+        "kept"
+      ],
+      correct: 1
+    },
+    {
+      q: "9. I have escalated both the leaking radiator and the clogged kitchen sink to (9) ______ status.",
+      options: [
+        "cancelled",
+        "optional",
+        "priority",
+        "temporary"
       ],
       correct: 2
+    },
+    {
+      q: "10. ...we’ll cover the cost of a professional carpet cleaning at (10) ______.",
+      options: [
+        "your own risk",
+        "full price",
+        "no expense to you",
+        "half the cost"
+      ],
+      correct: 2
+    },
+    {
+      q: "11. ...and feel free to call my direct line at (403) 555-0148 if (11) ______.",
+      options: [
+        "anything comes up",
+        "everything is locked",
+        "nothing changes",
+        "someone moves out"
+      ],
+      correct: 0
     }
   ]
 },
 {
-    id: "t4",
-    title: "Should School Start Later in the Morning?",
-    body: `In many communities, the school day begins before eight in the morning. Although this schedule may suit some families, it can be difficult for teenagers. During adolescence, changes in the body's internal clock can make young people feel alert later in the evening and sleepy earlier in the morning. As a result, a student who goes to bed at a reasonable hour may still find it difficult to feel fully awake when the first lesson begins.
+  id: "t4",
+  title: "A Weekend Surprise and a Favour",
+  body: `Subject: You won’t believe my weekend (and a favour to ask)
 
-Some school districts have tested later starting times. In several cases, students reported getting more sleep, and schools recorded fewer late arrivals. A few districts also noticed modest improvements in academic results. However, these findings do not prove that changing the timetable will improve performance everywhere. Researchers point out that schools differ in their students' needs, teaching conditions, and surrounding communities.
+Hi Priya,
 
-Changing the schedule can affect more than students. Parents may arrange their working hours around the time their children leave and return from school. If the school day ends later, some parents may struggle to provide supervision in the afternoon. Sports practices, clubs, and part-time jobs may also need to be reorganized. In regions with limited daylight during winter, later dismissal could leave less time for outdoor activities.
+I hope your week has been calmer than mine. I have to tell you what happened, because I still can’t quite believe it.
 
-Transportation presents another challenge. School buses sometimes complete several routes in the morning, collecting students from different schools. Changing the start time at one school may affect the entire schedule. A district might need additional buses or drivers, which could increase costs. For communities already working with tight budgets, this expense may be difficult to manage.
+Last Friday I drove out to Canmore to look at the cabin we were thinking of renting for the February team retreat. The owner, Mr. Haldane, had promised to leave the key in a lockbox by the door. When I arrived, the lockbox was empty, and his phone went straight to voicemail. Rather than make the three-hour drive back, I decided to wait.
 
-Supporters of later start times argue that better planning can reduce these difficulties and that student well-being deserves serious attention. Critics agree that sleep matters but question whether one timetable can work for every community. Some districts have chosen to introduce small trials before making permanent changes. These trials allow administrators to collect information about attendance, transport, and family routines instead of relying only on assumptions.
+About two hours later, a woman pulled into the driveway and introduced herself as his daughter. She told me the cabin had been double-booked: a family from Calgary had arrived the night before, and her father, who was away on a fishing trip with no cell reception, had forgotten to update his calendar. She was extremely apologetic, and I was ready to head home empty-handed.
 
-The debate is therefore not simply about choosing an earlier or later hour. It is about weighing possible benefits against practical consequences and deciding whether a change suits the needs of a particular community.`,
-    questions: [
-      {
-        q: "Why do biological shifts during adolescence complicate early morning academic engagement?",
-        options: [
-          "Teenagers naturally require significantly more hours of sleep than younger students.",
-          "Circadian changes shift natural alertness to later hours, impairing morning wakefulness.",
-          "Late-night study habits prevent students from maintaining reasonable bedtimes.",
-          "Early schedules force schools to compress core lessons into morning hours."
-        ],
-        correct: 1
-      },
-      {
-        q: "How does the passage contextualize the reported academic gains from later start times?",
-        options: [
-          "As definitive proof that delayed timetables enhance performance across all districts.",
-          "As preliminary observations that may not translate universally due to local variables.",
-          "As evidence that student attendance has a direct correlation with test results.",
-          "As findings that researchers dismissed due to flawed data collection methods."
-        ],
-        correct: 1
-      },
-      {
-        q: "In paragraph three, the term 'supervision' specifically refers to:",
-        options: [
-          "Direct parental or adult oversight of students after the delayed school day ends.",
-          "Professional coaching provided during rescheduled extracurricular activities.",
-          "Employer monitoring of high school students working part-time evening jobs.",
-          "School board evaluation of district transportation and scheduling efficiency."
-        ],
-        correct: 0
-      },
-      {
-        q: "Adjusting start times at a single institution can create district-wide financial strain because:",
-        options: [
-          "Driver union agreements mandate higher hourly wages for delayed afternoon routes.",
-          "Interconnected busing routes may demand additional vehicles and personnel to operate.",
-          "Parents are forced to request subsidized municipal transit for after-school care.",
-          "Winter daylight limitations require installing costly lighting on outdoor fields."
-        ],
-        correct: 1
-      },
-      {
-        q: "What primary rationale leads administrative boards to implement provisional pilot schedules?",
-        options: [
-          "To satisfy critic demands for a permanent return to traditional morning schedules.",
-          "To gather empirical data on local family patterns and transit logistics before deciding.",
-          "To eliminate the financial need for additional morning transportation drivers.",
-          "To guarantee immediate improvements in district-wide standardized test scores."
-        ],
-        correct: 1
-      },
-      {
-        q: "Which statement best characterizes the author's overarching perspective on the schedule debate?",
-        options: [
-          "The physiological benefits of extra sleep strictly outweigh any logistical inconvenience.",
-          "The financial burdens on municipal transit make schedule changes impractical for most.",
-          "The decision requires balancing potential wellness benefits against specific community logistics.",
-          "The policy should be universally mandated across all regions to ensure educational equity."
-        ],
-        correct: 2
-      }
-    ]
-  },
-  {
-    id: "t5",
-    title: "The Growing Use of Electric Bikes",
-    body: `Electric bikes, commonly known as e-bikes, are becoming more visible in cities and smaller communities. They resemble ordinary bicycles but include a motor that provides assistance while the rider pedals. This support can make hills easier to climb and longer journeys less tiring. For people who would otherwise avoid cycling because of distance or physical effort, an e-bike may offer a practical alternative.
+That’s when the twist happened. The father of the family staying in the cabin came out to see what the commotion was about, and invited me in for a coffee to warm up. We started chatting, and it turned out he was Greg Wilson, the regional manager at Northgate Supply, the client we’ve been trying to get a meeting with since September! After an hour of conversation about our services, he agreed to hear our full proposal this Monday at 9:00 a.m. at our office.
 
-Cost is one reason for their growing popularity. Compared with owning and operating a car, an e-bike generally requires less money for energy and parking. Riders can also avoid some traffic delays, particularly on routes with suitable cycling infrastructure. These savings do not mean that e-bikes are inexpensive for everyone, however. A reliable model can require a significant initial payment, and battery replacement may add to the cost after several years of use.
+Here’s the problem. I’m supposed to be at the warehouse that morning for the annual inventory audit, and I can’t move it. So I was wondering if you could present the pricing section of the proposal on Monday. I would also be grateful if you could update the pricing spreadsheet on the shared drive with the new freight rates, since you know that file better than anyone.
 
-E-bikes may also change how people think about commuting. Someone who lives several kilometres from work might avoid cycling because they do not want to arrive exhausted or need to change clothes. Motor assistance can make the journey more manageable. This may encourage some commuters to leave their cars at home, although the effect depends on factors such as weather, distance, and the availability of safe routes.
+I realize this is short notice, but this could be a huge contract for us. Let me know as soon as you can.
 
-Their increasing use has raised questions about shared spaces. In some places, cyclists and pedestrians use the same paths. Pedestrians may feel uncomfortable when faster e-bikes pass close to them, while riders may be uncertain about which paths they are allowed to use. Local authorities are responding in different ways, including reviewing speed rules, improving signs, and separating walking and cycling areas where space permits.
+Thanks a million,
+Marcus
 
-Safety depends on more than regulations. Riders need to understand how their particular e-bike operates, remain aware of other path users, and follow local requirements. Cities also have a role to play by designing routes that are clear and suitable for different types of travel. If these responsibilities are addressed together, e-bikes could become a useful part of a wider transportation system rather than simply a replacement for cars.
+---
 
-Their future popularity will likely depend not only on the technology itself but also on whether communities can adapt streets and rules to accommodate it.`,
-    questions: [
-      {
-        q: "How do e-bikes primarily alter the physical demand placed on commuters?",
-        options: [
-          "They utilize fully automated propulsion, eliminating the necessity for pedaling.",
-          "They provide motorized pedal support, mitigating exhaustion on difficult terrain.",
-          "They restrict travel speeds automatically on steep inclines to maintain safety.",
-          "They allow riders to bypass municipal regulations on pedestrian walkways."
-        ],
-        correct: 1
-      },
-      {
-        q: "Why does the author cite battery replacement alongside initial purchase prices?",
-        options: [
-          "To demonstrate that long-term vehicle maintenance matches automobile expenses.",
-          "To clarify that overall affordability is qualified by ongoing capital requirements.",
-          "To argue that municipal subsidies are necessary for widespread adoption.",
-          "To prove that e-bikes deteriorate faster than traditional non-motorized cycles."
-        ],
-        correct: 1
-      },
-      {
-        q: "In paragraph three, the phrase 'the effect' specifically refers to:",
-        options: [
-          "The extent to which motor assistance motivates commuters to replace automobile trips.",
-          "The physical fatigue experienced when riding over several kilometers in bad weather.",
-          "The financial savings achieved by avoiding paid parking and fuel purchases.",
-          "The necessity for workplace facilities allowing cyclists to change clothing."
-        ],
-        correct: 0
-      },
-      {
-        q: "Friction between pedestrians and e-bike riders on shared infrastructure stems mainly from:",
-        options: [
-          "Riders exceeding mechanical speed limits established for urban roads.",
-          "Pedestrians refusing to yield right-of-way on designated cycling corridors.",
-          "Speed differentials causing discomfort and ambiguous path use regulations.",
-          "Local authorities banning motorized vehicles from all municipal parks."
-        ],
-        correct: 2
-      },
-      {
-        q: "According to the text, achieving a safe, integrated urban transit network requires:",
-        options: [
-          "Restricting e-bikes exclusively to roadways populated by passenger cars.",
-          "A combination of rider accountability, operational knowledge, and municipal planning.",
-          "Replacing all conventional bicycles and public buses with motorized alternatives.",
-          "Mandating that e-bike manufacturers cap vehicle speeds to match pedestrian movement."
-        ],
-        correct: 1
-      },
-      {
-        q: "What can be inferred regarding the long-term integration of e-bikes into urban transit?",
-        options: [
-          "Technological advancements in battery life alone will guarantee widespread adoption.",
-          "Success relies on civic willingness to update physical infrastructure and legal frameworks.",
-          "E-bikes will eventually make traditional public bus and train networks obsolete.",
-          "Most municipalities plan to restrict e-bike usage as pedestrian populations grow."
-        ],
-        correct: 1
-      }
-    ]
-  },
+Reply Email (Questions 7–11)
+Subject: RE: You won’t believe my weekend (and a favour to ask)
+
+Hi Marcus,
+
+What a story! Only you could get locked out of a cabin and walk away with a (7) ______. Congratulations!
+
+Unfortunately, I can’t present at 9:00 on Monday. I’m attending a training seminar in Edmonton, and I won’t be back in the office until about 11:30. I’m sorry, I know the timing is terrible.
+
+However, I don’t want to leave you (8) ______, so here’s what I can do. I’ll update the pricing spreadsheet with the new freight rates this evening and email it to you by noon tomorrow. I’d also suggest asking Jamal to present the pricing section. He helped me build those numbers last quarter, so he’ll be able to answer any (9) ______ questions. If Mr. Wilson wants to continue the conversation, I could join the meeting by video call after 11:30.
+
+By the way, my cousin runs a lodge near Banff, and it’s available the weekend of February 13. It sleeps twelve and costs $420 per night, with breakfast (10) ______. That might be a good backup for the retreat, but she needs an answer by Wednesday. Please let me know (11) ______ you would like me to ask her to hold it.
+
+Good luck on Monday!
+
+Priya`,
+  questions: [
+    {
+      q: "1. Why did Marcus decide to wait at the cabin?",
+      options: [
+        "He did not want to drive three hours back",
+        "He had lost the keys to his car",
+        "He was told to wait by the owner’s daughter",
+        "He wanted to meet the family from Calgary"
+      ],
+      correct: 0
+    },
+    {
+      q: "2. Who arrived at the cabin about two hours after Marcus?",
+      options: [
+        "Mr. Haldane, returning from his trip",
+        "A woman who was the owner’s daughter",
+        "A manager from Northgate Supply",
+        "A neighbour with a spare key"
+      ],
+      correct: 1
+    },
+    {
+      q: "3. Why could Marcus not reach Mr. Haldane by phone?",
+      options: [
+        "His phone had been turned off for the winter",
+        "He was in a meeting with a client",
+        "He was on a fishing trip without cell reception",
+        "He was driving to the airport"
+      ],
+      correct: 2
+    },
+    {
+      q: "4. What did Greg Wilson agree to do after talking with Marcus?",
+      options: [
+        "Rent the cabin for the February retreat",
+        "Sign a contract with Marcus’s company immediately",
+        "Visit the warehouse on Friday",
+        "Listen to the full proposal on Monday morning"
+      ],
+      correct: 3
+    },
+    {
+      q: "5. Which task does Marcus ask Priya to complete on the shared drive?",
+      options: [
+        "Upload the inventory audit results",
+        "Add the new freight rates to the pricing spreadsheet",
+        "Replace the proposal with a shorter version",
+        "Delete the old client contact list"
+      ],
+      correct: 1
+    },
+    {
+      q: "6. The phrase \"short notice\" in paragraph 5 is closest in meaning to:",
+      options: [
+        "A written warning",
+        "A very polite request",
+        "Little time to prepare",
+        "A low price"
+      ],
+      correct: 2
+    },
+    {
+      q: "7. ...walk away with a (7) ______. Congratulations!",
+      options: [
+        "client meeting",
+        "parking ticket",
+        "free vacation",
+        "full refund"
+      ],
+      correct: 0
+    },
+    {
+      q: "8. ...I don’t want to leave you (8) ______, so here’s what I can do.",
+      options: [
+        "ahead",
+        "stuck",
+        "curious",
+        "early"
+      ],
+      correct: 1
+    },
+    {
+      q: "9. ...he’ll be able to answer any (9) ______ questions.",
+      options: [
+        "empty",
+        "silent",
+        "tough",
+        "cheap"
+      ],
+      correct: 2
+    },
+    {
+      q: "10. ...costs $420 per night, with breakfast (10) ______.",
+      options: [
+        "refused",
+        "delayed",
+        "forgotten",
+        "included"
+      ],
+      correct: 3
+    },
+    {
+      q: "11. Please let me know (11) ______ you would like me to ask her to hold it.",
+      options: [
+        "whether",
+        "unless",
+        "although",
+        "because"
+      ],
+      correct: 0
+    }
+  ]
+},
+ {
+  id: "t5",
+  title: "Water Damage and a Place to Stay",
+  body: `Subject: Total chaos at my place (need your advice)
+
+Hi Daniel,
+
+Sorry I've been out of touch. The last few days have been completely insane, and I need to tell you everything.
+
+On Tuesday night I came home from work around eight and noticed a damp patch spreading across my bedroom ceiling. At first I assumed it was condensation, so I went to bed. At about 3:00 a.m., I woke up to the sound of dripping, and by the time I turned on the light, water was pouring through the ceiling directly onto my bed. I grabbed my laptop and ran upstairs to the apartment above mine.
+
+That's where the story gets strange. The tenant upstairs, Mr. Eriksen, answered the door in a bathrobe, completely calm, and said he had no idea there was a problem. It turned out he had fallen asleep while filling his bathtub, which was something he does every night, and the overflow drain was blocked. He was so embarrassed that he offered to pay for everything on the spot, which I wasn't expecting at all.
+
+The next morning, the building manager sent an inspector, who told me the damage is worse than we thought. The bedroom ceiling has to be replaced, and the flooring will need to dry for at least ten days before anyone can touch it. In the meantime, I can't sleep in the apartment because of the mould risk. My insurance agent says the claim could take two weeks to be approved.
+
+So here's my question. I know you have a spare room, and I was wondering if I could stay with you for about two weeks, starting this Saturday. I promise to keep out of your way, and I'd be happy to cook dinner a few times a week to make up for it. Also, would you mind if my sister dropped off a couple of boxes of my things at your place on Friday afternoon, since you're closer to her office?
+
+I'd completely understand if it's not a good time.
+
+Thanks,
+Sofia
+
+---
+
+Reply Email (Questions 7–11)
+Subject: RE: Total chaos at my place (need your advice)
+
+Hi Sofia,
+
+I can't believe it! I'm glad you got out safely, and that your laptop (7) ______. Mr. Eriksen sounds like a character.
+
+I wish I could say yes, but my spare room won't work this month. My parents are arriving from Winnipeg on the 23rd and staying through New Year's, so the room will be occupied. I'm really sorry. I feel awful saying no.
+
+That said, I don't want you to be (8) ______, so let me suggest a few things. First, you're welcome to leave your boxes at my place on Friday. There's plenty of room in the garage, and I'll be home all afternoon. Second, my friend Elena has a studio apartment near the university that she's not using over the holidays because she's visiting family in Italy. I mentioned your situation to her last night, and she said you could stay there for about three weeks for just the cost of utilities. She needs to know by Monday, so give her a call as soon as you can.
+
+Finally, call your insurance company again. Many policies cover temporary accommodation when an apartment becomes (9) ______, so you might be able to get a hotel paid for. My neighbour went through something similar last spring, and the insurer covered (10) ______ of it.
+
+Let me know how it goes, and come over for dinner on Sunday if you're free. You can tell me the rest of the story, (11) ______ you have the energy.
+
+Daniel`,
+  questions: [
+    {
+      q: "1. What did Sofia notice when she came home on Tuesday evening?",
+      options: [
+        "Water pouring onto her bed",
+        "A damp patch on her bedroom ceiling",
+        "A note from the building manager",
+        "A flooded kitchen floor"
+      ],
+      correct: 1
+    },
+    {
+      q: "2. What did Sofia take with her when she ran upstairs?",
+      options: [
+        "Her laptop",
+        "Her insurance papers",
+        "A bucket and a mop",
+        "Her phone charger"
+      ],
+      correct: 0
+    },
+    {
+      q: "3. Why was the bathtub in Mr. Eriksen's apartment overflowing?",
+      options: [
+        "The tap was broken and could not be turned off",
+        "A pipe in the wall had burst",
+        "He fell asleep and the overflow drain was blocked",
+        "He was away and had left the water running"
+      ],
+      correct: 2
+    },
+    {
+      q: "4. How long will the flooring need to dry before it can be touched?",
+      options: [
+        "Two days",
+        "One week",
+        "Two weeks",
+        "At least ten days"
+      ],
+      correct: 3
+    },
+    {
+      q: "5. According to Sofia, how long might the insurance claim take?",
+      options: [
+        "A few hours",
+        "About two weeks",
+        "Almost a month",
+        "Until the new year"
+      ],
+      correct: 1
+    },
+    {
+      q: "6. The phrase \"on the spot\" in paragraph 3 is closest in meaning to:",
+      options: [
+        "At the scene of the accident",
+        "After careful thought",
+        "Immediately",
+        "With a small stain"
+      ],
+      correct: 2
+    },
+    {
+      q: "7. ...and that your laptop (7) ______.",
+      options: [
+        "survived",
+        "expired",
+        "traveled",
+        "belonged"
+      ],
+      correct: 0
+    },
+    {
+      q: "8. ...I don't want you to be (8) ______, so let me suggest a few things.",
+      options: [
+        "famous",
+        "stuck",
+        "careful",
+        "generous"
+      ],
+      correct: 1
+    },
+    {
+      q: "9. ...when an apartment becomes (9) ______, so you might be able to get a hotel paid for.",
+      options: [
+        "crowded",
+        "affordable",
+        "unliveable",
+        "decorated"
+      ],
+      correct: 2
+    },
+    {
+      q: "10. ...the insurer covered (10) ______ of it.",
+      options: [
+        "none",
+        "half",
+        "few",
+        "all"
+      ],
+      correct: 3
+    },
+    {
+      q: "11. You can tell me the rest of the story, (11) ______ you have the energy.",
+      options: [
+        "if",
+        "unless",
+        "while",
+        "since"
+      ],
+      correct: 0
+    }
+  ]
+},
 
   {
     id: "t6",
