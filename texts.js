@@ -13,301 +13,303 @@
 const TEXTS = [
 {
   id: "t1",
-  title: "Invitation: Annual Volunteer Appreciation Dinner",
-  body: `Subject: Invitation: Annual Volunteer Appreciation Dinner
+  title: "Urgent Update: Orthopedic Referral & Imaging Discrepancy",
+  body: `Subject: Urgent Update: Orthopedic Referral & Imaging Discrepancy
 
-Dear Maya,
+Dear Mr. Carter,
 
-As another busy year at the Green Valley Community Centre wraps up, I wanted to drop you a quick note to thank you for everything you’ve done over the past twelve months. Stepping up to coordinate our weekend food drives—especially during the winter rush—and taking new volunteers under your wing has made a real impact on families in our neighbourhood.
+I’m writing to follow up on your visit with Dr. Hannah Patel on November 18 regarding the persistent swelling and clicking in your right knee. Earlier this week, we sent an urgent referral to the Westview Orthopedic Clinic, and they’ve confirmed an initial consultation with Dr. Gregory Shaw on Thursday, December 10, at 10:15 AM at their main office (Suite 310, 880 Pine Street).
 
-To show our appreciation, we’re hosting our Annual Volunteer Appreciation Dinner on Saturday, January 23, at 6:00 PM at Maple Hall (420 Oak Avenue). Bistro Verde will be catering a three-course meal with vegetarian and gluten-free choices available. Afterward, we’ll hold a brief awards presentation, followed by live acoustic music.
+However, while putting your file together, Dr. Patel spotted an unexpected issue with the imaging records from Valley Diagnostic Centre. Even though your requisition clearly specified your right knee, the radiologist’s report in your chart describes a minor meniscus tear in your left knee—and lists the scan date as November 2, despite your actual appointment taking place on November 12. It looks like the centre may have accidentally merged your report with another patient’s file. We’ve already contacted them to look into this, and they assured us they’ll track down the correct images before the end of the week.
 
-You’re welcome to bring one guest along. Could you please get back to me by January 12 to let me know if you can make it, whether you’ll be bringing someone, and if either of you has any dietary restrictions? That way, I can give the caterer an accurate headcount.
+In the meantime, please plan to keep the December 10 appointment so you don’t lose your spot—Dr. Shaw’s waitlist currently runs over four months. Be sure to bring your provincial health card, a list of current medications, and a pair of loose shorts for the exam. Since there’s a slight chance the corrected X-ray and MRI disk won’t come through electronically in time, we’d also like you to drop by Northside Family Medical Clinic on Wednesday afternoon to pick up a backup hard copy just in case. Please arrive at Westview 20 minutes early to fill out their new patient intake forms.
 
-Thanks again for being such a dependable part of the centre. I really hope to see you there!
+Could you reply to this email or call us at (403) 555-0164 by Tuesday, December 1, to confirm the date and let us know if you’ve had any new symptoms since your last visit?
 
-Warm regards,
-David Miller
-Volunteer Coordinator
-Green Valley Community Centre
+Kind regards,
+Rachel Adams
+Medical Office Assistant
+Northside Family Medical Clinic
 
 ---
 
 Reply Email (Questions 7–11)
-Subject: Re: Invitation: Annual Volunteer Appreciation Dinner
+Subject: Re: Urgent Update: Orthopedic Referral & Imaging Discrepancy
 
-Hi David,
+Hi Rachel,
 
-Thanks so much for the lovely note and the invitation! Working with the food drive crew has been such a (7) ______ experience this year, and it’s wonderful to see the centre recognize everyone’s hard work.
+Thanks so much for (7) ______ that mix-up before my appointment—I honestly didn’t even think to check which side was listed when the technician handed me my slip! That actually explains something strange, too: when I checked my provincial health portal last night, I noticed a completely unfamiliar prescription note under my imaging tab and just assumed it was a (8) ______ in the app. I’m really glad Dr. Patel looked closer.
 
-Count me in for the dinner on January 23! I’ll be bringing my husband, Mark, with me. (8) ______, I’m a vegetarian, while Mark doesn’t have any allergies or special dietary needs.
+Unfortunately, I’ve run into a scheduling conflict on Thursday, December 10. My supervisor just enrolled me in a mandatory safety certification course that runs all morning from 8:00 AM to 12:30 PM. Since Dr. Shaw’s waitlist is over four months long, I definitely don’t want to cancel and go to the (9) ______. Could you ask Westview if they have anything open later that Thursday after 2:00 PM, or maybe an early slot on Friday, December 11?
 
-Also, if you could use an (9) ______ with setting up the tables or welcoming people at the door, I’d be glad to (10) ______ an hour early—just say the word.
+If I truly have to miss the course, I can try asking my manager to move me to next month’s session, though I’d rather keep that as a (10) ______. On the bright side, my knee hasn’t locked up again this week, though it still feels noticeably stiff whenever I climb stairs or kneel at work.
 
-I’m really (11) ______ seeing the whole team and celebrating together.
+I’ll (11) ______ Northside on Wednesday around 4:00 PM to pick up the backup report—hopefully Valley Diagnostic Centre will have everything sorted out by then! Thanks again for staying on top of this.
 
-Best,
-Maya Patel`,
+Best regards,
+Michael Carter
+(403) 555-0189`,
   questions: [
     {
-      q: "1. What is the main purpose of David’s email?",
+      q: "1. What is the main purpose of Rachel’s email?",
       options: [
-        "To recruit volunteers for the upcoming winter food drive",
-        "To invite Maya to an appreciation event and request her RSVP",
-        "To ask Maya to help cater the annual community dinner",
-        "To introduce a new volunteer coordinator to the team"
+        "To cancel Mr. Carter’s consultation with Dr. Gregory Shaw",
+        "To share appointment details and flag a mistake in his medical imaging",
+        "To tell Mr. Carter that he needs surgery on his left knee",
+        "To remind Mr. Carter to book a follow-up visit with Dr. Patel"
       ],
       correct: 1
     },
     {
-      q: "2. According to the email, what did Maya do this year?",
+      q: "2. What discrepancy did Dr. Patel discover in the report from Valley Diagnostic Centre?",
       options: [
-        "She donated money to Maple Hall",
-        "She hired Bistro Verde for community events",
-        "She organized weekend food drives and trained newcomers",
-        "She performed live acoustic music at the centre"
-      ],
-      correct: 2
-    },
-    {
-      q: "3. What will happen after the meal?",
-      options: [
-        "Guests will participate in a weekend food drive",
-        "New volunteers will sign up for the next year",
-        "There will be an awards ceremony and live music",
-        "Bistro Verde will give a cooking demonstration"
-      ],
-      correct: 2
-    },
-    {
-      q: "4. Why does David ask Maya to reply by January 12?",
-      options: [
-        "To reserve tickets for the acoustic concert",
-        "To finalize the guest count and meal requirements for the caterer",
-        "To decide whether the event should be moved to a larger hall",
-        "To collect volunteer feedback before the awards presentation"
+        "The X-ray images were completely blurry and unreadable",
+        "The report showed the wrong knee and an incorrect scan date",
+        "The imaging centre had lost Mr. Carter’s provincial health card",
+        "The referral was sent to the wrong orthopedic clinic"
       ],
       correct: 1
     },
     {
-      q: "5. Which statement about guests is TRUE?",
+      q: "3. Why does Rachel advise Mr. Carter to keep his December 10 appointment?",
       options: [
-        "Volunteers may invite up to two family members",
-        "Guests must pay separately for the three-course meal",
-        "Only vegetarian guests are allowed to attend",
-        "Each volunteer is allowed to bring one guest"
+        "Valley Diagnostic Centre has already sent the corrected images electronically",
+        "Dr. Shaw is going on vacation for four months in January",
+        "Rescheduling would likely mean waiting over four months for another slot",
+        "His referral will expire if he doesn’t visit Westview this year"
+      ],
+      correct: 2
+    },
+    {
+      q: "4. Which of the following is Mr. Carter NOT asked to bring to Westview Orthopedic Clinic?",
+      options: [
+        "A pair of loose-fitting shorts",
+        "His provincial health card",
+        "A list of his current medications",
+        "His original requisition slip from November 18"
       ],
       correct: 3
     },
     {
-      q: "6. The phrase \"taking new volunteers under your wing\" in paragraph 1 is closest in meaning to:",
+      q: "5. Why should Mr. Carter visit Northside Family Medical Clinic on Wednesday afternoon?",
       options: [
-        "Guiding and supporting new volunteers",
-        "Checking new volunteers’ attendance",
-        "Replacing experienced volunteers",
-        "Giving new volunteers strict deadlines"
+        "To pick up a physical backup copy of his imaging if needed",
+        "To fill out Westview’s new patient intake forms",
+        "To have his right knee scanned a second time",
+        "To meet briefly with Dr. Patel before his trip"
       ],
       correct: 0
     },
     {
-      q: "7. Working with the food drive crew has been such a (7) ______ experience this year...",
+      q: "6. The phrase \"track down the correct images\" in paragraph 2 is closest in meaning to:",
       options: [
-        "exhausting",
-        "rewarding",
-        "temporary",
-        "confusing"
+        "Delete the incorrect files permanently",
+        "Find and retrieve the right scan records",
+        "Print extra copies of the radiologist’s summary",
+        "Transfer Mr. Carter’s file to another hospital"
       ],
       correct: 1
     },
     {
-      q: "8. (8) ______, I’m a vegetarian, while Mark doesn’t have any allergies or special dietary needs.",
+      q: "7. Thanks so much for (7) ______ that mix-up before my appointment...",
       options: [
-        "For example",
-        "However",
-        "Regarding the menu",
-        "In contrast"
+        "causing",
+        "catching",
+        "ignoring",
+        "hiding"
+      ],
+      correct: 1
+    },
+    {
+      q: "8. ...and just assumed it was a (8) ______ in the app.",
+      options: [
+        "feature",
+        "benefit",
+        "glitch",
+        "discount"
       ],
       correct: 2
     },
     {
-      q: "9. Also, if you could use an (9) ______ with setting up the tables or welcoming people at the door...",
+      q: "9. ...I definitely don’t want to cancel and go to the (9) ______.",
       options: [
-        "extra pair of hands",
-        "empty seat",
-        "extra hour",
-        "open invitation"
+        "back of the line",
+        "front of the office",
+        "end of the day",
+        "middle of the week"
       ],
       correct: 0
     },
     {
-      q: "10. ...I’d be glad to (10) ______ an hour early—just say the word.",
+      q: "10. ...though I’d rather keep that as a (10) ______.",
+      options: [
+        "first choice",
+        "quick fix",
+        "last resort",
+        "daily routine"
+      ],
+      correct: 2
+    },
+    {
+      q: "11. I’ll (11) ______ Northside on Wednesday around 4:00 PM to pick up the backup report...",
       options: [
         "put off",
-        "drop by",
-        "turn down",
-        "give up"
+        "swing by",
+        "call off",
+        "run out of"
       ],
       correct: 1
-    },
-    {
-      q: "11. I’m really (11) ______ seeing the whole team and celebrating together.",
-      options: [
-        "looking forward to",
-        "responsible for",
-        "worried about",
-        "tired of"
-      ],
-      correct: 0
     }
   ]
 },
 {
   id: "t2",
-  title: "Flexible Work Schedule Request",
-  body: `Subject: Flexible Work Schedule Request
+  title: "Invitation: Central Alberta Small Business Mixer (Plus a Quick Venue Update!)",
+  body: `Subject: Invitation: Central Alberta Small Business Mixer (Plus a Quick Venue Update!)
 
-Dear Sarah,
+Dear Lucas,
 
-I hope your week is off to a good start. I’m writing to request a temporary change to my work schedule starting Monday, February 1, through the end of May.
+It was great running into you at the Chamber of Commerce coffee morning last month. As promised, I’m reaching out to formally invite you and a colleague to our Winter Small Business Networking Mixer, hosted by the Riverbend Business Alliance. We’re bringing together local contractors, tech founders, and retail owners for an evening of practical conversation, short roundtable discussions, and informal introductions.
 
-My spouse’s shift at the hospital was recently adjusted, so we need to rethink our morning routine to manage school drop-offs for our kids. Because of that, I’d like to shift my hours by one hour: instead of working 8:30 AM to 4:30 PM, I’m proposing 9:30 AM to 5:30 PM, Monday to Friday. My total weekly hours would stay the same at 40 hours.
+The event is set for Thursday, January 28, from 5:30 PM to 8:00 PM. Originally, we had booked the mezzanine at the Downtown Arts Centre, but we just received notice that they’re closing early for emergency electrical work that week. Luckily, we managed to move everything just two blocks away to the Cedar Room at the Heritage Hotel (315 Ross Street). Parking is free in the rear lot after 5:00 PM, though spaces fill up quickly, so carpooling is a good idea.
 
-I’ve given some thought to making sure this doesn’t disrupt the team’s workflow. Most of our morning client calls are scheduled after 10:00 AM, so I’d still be available for all of them. For anything urgent that comes in between 8:30 and 9:30 AM, Tom has generously offered to flag it for me. In return, I can cover late-afternoon inquiries from our West Coast clients during that extra hour from 4:30 to 5:30 PM.
+In addition to light appetizers and a cash bar, we’re running a two-minute spotlight segment where five local business owners can briefly pitch what they do and share what kind of partnerships they’re looking for this year. One of our confirmed speakers had to cancel yesterday due to a family emergency, so we suddenly have one open slot left. Given how much interest there was in your custom fabrication work at the coffee morning, I’d love to reserve that spot for you—no slides needed, just a quick introduction.
 
-Please let me know if this setup works for the department, or if you’d prefer to touch base briefly in person to go over the details.
+Tickets are $25 per person for non-members and free for Alliance members (if you’d like to bring a colleague, their spot can be billed at the member rate as well). Please reply by January 19 to confirm whether you’re coming, let me know if you want the spotlight slot, and share any dietary needs.
 
-Thanks so much for your time and understanding.
+Looking forward to catching up and introducing you to a few great contacts!
 
-Best regards,
-Daniel Brooks
-Project Coordinator
+Warm regards,
+Natalie Grant
+Events Director
+Riverbend Business Alliance
 
 ---
 
 Reply Email (Questions 7–11)
-Subject: Re: Flexible Work Schedule Request
+Subject: Re: Invitation: Central Alberta Small Business Mixer (Plus a Quick Venue Update!)
 
-Hi Daniel,
+Hi Natalie,
 
-Thanks for giving me plenty of notice and clearly laying out how this change will fit with the team’s needs.
+Thanks so much for thinking of me—and for the heads-up about the venue change! It would have been pretty embarrassing to (7) ______ at the Arts Centre only to find the doors locked.
 
-I’m happy to approve the 9:30 AM to 5:30 PM schedule on a (7) ______ starting February 1. Actually, having someone around until 5:30 PM will be a big (8) ______ for our West Coast clients.
+Count me in for January 28, and I’d like to bring my shop supervisor, Owen, along as well. As for the two-minute spotlight slot, I’ll gladly (8) ______ it. We’ve actually been looking to connect with local contractors who need small-batch aluminum parts, so the timing couldn’t be better. I’ll keep it short and (9) ______, just like you suggested.
 
-To keep things running smoothly, please update your email signature and the shared team calendar before the end of January, and stay in touch with Tom regarding morning (9) ______. Let’s check in during the first week of March to see how it’s going and confirm the setup for the (10) ______ of the spring.
+One small wrinkle on our end: Owen has a late delivery scheduled that afternoon, so we might arrive around 5:45 PM instead of right at 5:30 PM. (10) ______, we shouldn’t miss the spotlight segment since that usually happens after everyone grabs a drink—right?
 
-If anything comes up before then, feel free to (11) ______ my office.
+Neither of us has any dietary restrictions. Let me know if you need Owen’s full name for his (11) ______ ahead of time, and thanks again for organizing this!
 
-Best regards,
-Sarah Jenkins
-Operations Manager`,
+Best,
+Lucas Reid
+Owner, Reid Precision Works`,
   questions: [
     {
-      q: "1. Why is Daniel writing to Sarah?",
+      q: "1. What is the main purpose of Natalie’s email?",
       options: [
-        "To ask for fewer weekly hours until the end of May",
-        "To request a temporary shift in his daily start and end times",
-        "To inform her that he is leaving the company in February",
-        "To complain about his spouse’s hospital schedule"
+        "To ask Lucas to sponsor the Heritage Hotel’s renovations",
+        "To invite Lucas to a networking event, update the venue, and offer a speaking slot",
+        "To cancel the Winter Small Business Networking Mixer due to electrical work",
+        "To recruit Lucas as the new Events Director for the Alliance"
       ],
       correct: 1
     },
     {
-      q: "2. What caused Daniel to make this request?",
+      q: "2. Why was the event moved to the Heritage Hotel?",
       options: [
-        "His children are starting at a new school further away",
-        "He wants to avoid taking morning client calls",
-        "His spouse’s work hours changed, affecting school drop-offs",
-        "Tom asked to switch shifts with him for the spring"
+        "The Downtown Arts Centre became too expensive to rent",
+        "More people registered than the mezzanine could hold",
+        "The original venue is closing early for urgent electrical repairs",
+        "Attendees preferred a location with free daytime parking"
       ],
       correct: 2
     },
     {
-      q: "3. How will Daniel’s weekly workload change if his request is approved?",
+      q: "3. What opportunity opened up because of a last-minute cancellation?",
       options: [
-        "He will work five fewer hours per week",
-        "He will work four longer days instead of five",
-        "He will work extra hours on weekends",
-        "His total hours per week will remain the same"
-      ],
-      correct: 3
-    },
-    {
-      q: "4. How does Daniel plan to handle urgent emails between 8:30 and 9:30 AM?",
-      options: [
-        "He will respond to them from home before dropping off his kids",
-        "Tom will mark them for Daniel to review later",
-        "They will be forwarded to West Coast staff",
-        "Clients will be asked to call after 10:00 AM"
-      ],
-      correct: 1
-    },
-    {
-      q: "5. What benefit does Daniel mention about working until 5:30 PM?",
-      options: [
-        "He can finish his paperwork in a quiet office",
-        "He can attend more morning meetings",
-        "He can assist West Coast clients later in the afternoon",
-        "He can train new project coordinators"
+        "A free membership with the Riverbend Business Alliance",
+        "A private booth to display physical products",
+        "A two-minute slot to introduce a business to the group",
+        "A chance to cater appetizers for the evening"
       ],
       correct: 2
     },
     {
-      q: "6. The phrase \"touch base briefly\" in paragraph 4 is closest in meaning to:",
+      q: "4. What does Natalie suggest about parking at the Cedar Room?",
       options: [
-        "Have a quick conversation",
-        "Send a formal written report",
-        "Cancel a scheduled meeting",
-        "Switch departments temporarily"
+        "It is free in the back lot after 5:00 PM, but limited",
+        "Only Alliance members are allowed to park on Ross Street",
+        "Guests must pay $25 for overnight hotel parking",
+        "There is no parking anywhere near the Heritage Hotel"
       ],
       correct: 0
     },
     {
-      q: "7. I’m happy to approve the 9:30 AM to 5:30 PM schedule on a (7) ______ starting February 1.",
+      q: "5. According to the email, how much would Lucas’s colleague pay if Lucas is an Alliance member?",
       options: [
-        "permanent contract",
-        "one-month trial basis",
-        "part-time schedule",
-        "temporary leave"
+        "$25 per person",
+        "Free of charge",
+        "Half of the non-member price",
+        "Only the cost of appetizers"
       ],
       correct: 1
     },
     {
-      q: "8. Actually, having someone around until 5:30 PM will be a big (8) ______ for our West Coast clients.",
+      q: "6. The phrase \"catching up\" in the final paragraph is closest in meaning to:",
       options: [
-        "plus",
+        "Arguing about past business deals",
+        "Talking again to hear each other’s latest news",
+        "Leaving an event before it finishes",
+        "Submitting an application before a deadline"
+      ],
+      correct: 1
+    },
+    {
+      q: "7. It would have been pretty embarrassing to (7) ______ at the Arts Centre only to find the doors locked.",
+      options: [
+        "show up",
+        "call off",
+        "drop out",
+        "hold back"
+      ],
+      correct: 0
+    },
+    {
+      q: "8. As for the two-minute spotlight slot, I’ll gladly (8) ______ it.",
+      options: [
+        "refuse",
+        "grab",
         "delay",
-        "risk",
-        "mistake"
-      ],
-      correct: 0
-    },
-    {
-      q: "9. ...and stay in touch with Tom regarding morning (9) ______.",
-      options: [
-        "salaries",
-        "coverage",
-        "vacations",
-        "deadlines"
+        "miss"
       ],
       correct: 1
     },
     {
-      q: "10. ...and confirm the setup for the (10) ______ of the spring.",
+      q: "9. I’ll keep it short and (9) ______, just like you suggested.",
       options: [
-        "beginning",
-        "middle",
-        "rest",
-        "end"
+        "complicated",
+        "noisy",
+        "to the point",
+        "off topic"
       ],
       correct: 2
     },
     {
-      q: "11. If anything comes up before then, feel free to (11) ______ my office.",
+      q: "10. (10) ______, we shouldn’t miss the spotlight segment since that usually happens after everyone grabs a drink—right?",
       options: [
-        "drop by",
-        "put away",
-        "look into",
-        "turn off"
+        "Unfortunately",
+        "Fortunately",
+        "Hopefully",
+        "Suddenly"
+      ],
+      correct: 2
+    },
+    {
+      q: "11. Let me know if you need Owen’s full name for his (11) ______ ahead of time...",
+      options: [
+        "name tag",
+        "business loan",
+        "parking ticket",
+        "invoice"
       ],
       correct: 0
     }
@@ -315,306 +317,320 @@ Operations Manager`,
 },
 {
   id: "t3",
-  title: "Urgent Maintenance Complaint – Unit 408",
-  body: `Subject: Urgent Maintenance Complaint – Unit 408
+  title: "Urgent Request: Booth B-14 Relocation – Prairie Tech & Manufacturing Expo",
+  body: `Subject: Urgent Request: Booth B-14 Relocation – Prairie Tech & Manufacturing Expo
 
-Dear Mr. Henderson,
+Dear Mr. Novak,
 
-I’m writing about an ongoing maintenance issue in my apartment (Unit 408, Maplewood Towers) that still hasn’t been resolved, even though I’ve already called the management office twice.
+I hope preparations for next month’s Prairie Tech & Manufacturing Expo (March 12–14) are coming along smoothly. I’m writing on behalf of Northern Edge Precision, a confirmed exhibitor, to request an urgent relocation of our assigned space (Booth B-14) before the final exhibitor directory goes to print on Friday, February 26.
 
-Since Tuesday, December 15, the radiator in the main bedroom has been leaking steadily and soaking the carpet near the window. On top of that, the kitchen sink drain is badly clogged and takes nearly twenty minutes to empty. When I first reported these issues on Tuesday, I was told a plumber would be sent within 48 hours, yet no one has shown up or reached out to reschedule.
+When we registered back in October, we chose Booth B-14 specifically because the preliminary floor plan placed it near the quiet East Atrium, right beside the hospitality lounge. However, after downloading yesterday’s revised floor plan, we noticed two major issues that could seriously affect our setup. First, the Live Industrial Demo Zone now appears directly across the aisle from us. Since we’re showcasing delicate optical sensors and running voice-guided demos on three touchscreen kiosks, constant noise from cutting tools and compressors would make it nearly impossible for visitors to hear us—not to mention the dust risk to our equipment.
 
-With the freezing temperatures outside, I’m worried that the leak could damage the flooring or lead to mold if left unchecked much longer. I would really appreciate it if you could send a qualified technician to inspect and fix both problems no later than Monday, December 21.
+To make matters worse, our main regional competitor, Apex Sensing Corp., has been assigned to Booth B-12, right next door. Having both companies share a divider wall puts everyone in an awkward spot and isn’t what we expected when we paid for a premium location.
 
-Please note that I’ll be home all day Saturday. Alternatively, maintenance has my permission to enter with the master key between 9:00 AM and 4:00 PM on Monday, as long as I get advance notice by email or text.
+I checked the interactive map this morning and saw that Booth D-08 (a corner unit near the main seminar hallway) still shows as available. Could we transfer our booking there instead? We’re bringing an oversized wooden display crate that needs extra clearance during load-in, so a corner spot would make Thursday afternoon’s setup much safer and faster. Also, since we’ve already paid for a 20-amp electrical drop and high-speed wired internet at B-14, we’d need confirmation that those utilities can be moved without an extra re-wiring fee.
 
-Thank you for your prompt attention to this matter.
+I know how hectic things get this close to the show, so I really appreciate your help finding a workable solution.
 
-Sincerely,
-Elena Kovalenko
-Tenant, Unit 408
-(403) 555-0192
+Best regards,
+Claire Tremblay
+Events & Marketing Director
+Northern Edge Precision
+(780) 555-0137
 
 ---
 
 Reply Email (Questions 7–11)
-Subject: Re: Urgent Maintenance Complaint – Unit 408
+Subject: Re: Urgent Request: Booth B-14 Relocation – Prairie Tech & Manufacturing Expo
 
-Dear Ms. Kovalenko,
+Hi Claire,
 
-Thank you for bringing this to my attention, and please accept my sincere apologies for the (7) ______ in handling your repair requests. Because of an unusually high volume of heating calls during this cold snap, our scheduling system accidentally (8) ______ your ticket down the queue.
+Thank you for flagging those details so quickly—I completely understand your concerns about both the noise and sharing a wall with a direct competitor.
 
-I have escalated both the leaking radiator and the clogged kitchen sink to (9) ______ status. Our licensed plumber, Mark Evans, is scheduled to stop by your unit on Saturday, December 19, between 1:00 PM and 3:00 PM. He will bring replacement valves and a drain auger so he can tackle both issues in one visit.
+First, I can (7) ______ about the Live Industrial Demo Zone. It turns out our graphic designer accidentally uploaded an outdated draft layer in yesterday’s PDF. The demo area is actually staying in Hall C (far south end), behind two sound-insulated partitions, so noise and dust won’t be an issue in the B-section at all. We’ll be sending out a corrected map later this afternoon.
 
-Once the leak is fixed, we’ll also have our building caretaker drop off a commercial dehumidifier on Sunday to make sure the bedroom carpet dries thoroughly. If any water damage remains afterward, we’ll cover the cost of a professional carpet cleaning at (10) ______.
+Still, your point about Apex Sensing Corp. at B-12 is completely valid. We normally keep competing vendors at least one aisle apart, and somehow that (8) ______ when they upgraded their package last week. I’m happy to move you away from them at no extra charge.
 
-Please reply briefly to confirm that tomorrow’s afternoon window works for you, and feel free to call my direct line at (403) 555-0148 if (11) ______.
+Unfortunately, Booth D-08 is no longer open—a local robotics startup (9) ______ late last night, and the online portal hasn’t refreshed yet. On top of that, facilities let us know this morning that a scissor lift will be parked near the D-aisle until Thursday noon for an overhead sprinkler inspection, which would get in the way of your oversized crate.
+
+Instead, I can hold either of these alternatives until Wednesday, February 24, at 5:00 PM:
+
+Booth A-04 (Corner unit near the main entrance & coffee bar): Strong foot traffic and easy load-in straight from Loading Bay 2. The only (10) ______ is that it’s 2 feet shallower (10'×8' instead of 10'×10'), though I can waive the utility transfer fees.
+
+Booth E-16 (Inside the quiet Innovation Pavilion): Full 10'×10' footprint with no heavy-equipment neighbours, right beside the keynote check-in desk. Your existing 20-amp power drop and wired internet transfer seamlessly here, though load-in requires using Freight Elevator B instead of the main bay.
+
+Please let me know which option works best before Wednesday evening, and I’ll update your exhibitor badge packet and utility work order (11) ______.
 
 Best regards,
-Robert Henderson
-Property Manager
-Maplewood Towers`,
+Martin Novak
+Lead Trade Show Coordinator
+Prairie Tech & Manufacturing Expo
+(780) 555-0194`,
   questions: [
     {
-      q: "1. Why is Elena writing to Mr. Henderson?",
+      q: "1. Why is Claire requesting an urgent change before February 26?",
       options: [
-        "To request a new apartment at Maplewood Towers",
-        "To complain about unresolved repair issues in her unit",
-        "To cancel a plumber’s visit scheduled for Saturday",
-        "To ask for permission to install a new radiator"
+        "Her company wants to withdraw from the expo completely",
+        "The final exhibitor directory is being printed on that date",
+        "She needs to pay for her booth before registration closes",
+        "Her optical sensors have not been delivered yet"
       ],
       correct: 1
     },
     {
-      q: "2. According to the email, what happened after Elena’s first report on Tuesday?",
+      q: "2. According to the revised floor plan Claire saw, what problem would the Live Industrial Demo Zone cause?",
       options: [
-        "A plumber fixed the sink but left the radiator leaking",
-        "The management office called her to reschedule the visit",
-        "She was promised service within 48 hours, but no one came",
-        "She received a commercial dehumidifier from the caretaker"
+        "It would block visitors from finding the hospitality lounge",
+        "It would require Northern Edge Precision to bring extra compressors",
+        "Noise and dust from nearby equipment would disrupt her team’s demos and threaten their sensors",
+        "Her team would have to share their touchscreen kiosks with other exhibitors"
       ],
       correct: 2
     },
     {
-      q: "3. What is Elena mainly worried about regarding the leak?",
+      q: "3. What second concern does Claire raise about Booth B-14?",
       options: [
-        "Her heating bill will increase during the winter",
-        "The flooring could be ruined or mold might develop",
-        "The kitchen sink will stop draining completely",
-        "Her neighbours below will move out of the building"
-      ],
-      correct: 1
-    },
-    {
-      q: "4. By when does Elena want the repairs completed?",
-      options: [
-        "Tuesday, December 15",
-        "Friday, December 18",
-        "Sunday, December 20",
-        "Monday, December 21"
-      ],
-      correct: 3
-    },
-    {
-      q: "5. Under what condition can maintenance enter Unit 408 on Monday?",
-      options: [
-        "Only if Elena is physically inside the apartment",
-        "Between 9:00 AM and 4:00 PM, if they notify her in advance",
-        "At any time of day without using the master key",
-        "Only after calling her twice to confirm"
-      ],
-      correct: 1
-    },
-    {
-      q: "6. The phrase \"if left unchecked\" in paragraph 3 is closest in meaning to:",
-      options: [
-        "If not repaired or dealt with",
-        "If reported too early",
-        "If inspected by a tenant",
-        "If cleaned every day"
-      ],
-      correct: 0
-    },
-    {
-      q: "7. ...please accept my sincere apologies for the (7) ______ in handling your repair requests.",
-      options: [
-        "delay",
-        "refund",
-        "discount",
-        "agreement"
-      ],
-      correct: 0
-    },
-    {
-      q: "8. ...our scheduling system accidentally (8) ______ your ticket down the queue.",
-      options: [
-        "lifted",
-        "pushed",
-        "signed",
-        "kept"
-      ],
-      correct: 1
-    },
-    {
-      q: "9. I have escalated both the leaking radiator and the clogged kitchen sink to (9) ______ status.",
-      options: [
-        "cancelled",
-        "optional",
-        "priority",
-        "temporary"
+        "It is located too far from the main entrance",
+        "It lacks access to a 20-amp electrical drop",
+        "Her direct competitor is placed directly beside her booth",
+        "The divider wall between booths has been removed"
       ],
       correct: 2
     },
     {
-      q: "10. ...we’ll cover the cost of a professional carpet cleaning at (10) ______.",
+      q: "4. Why does Claire prefer Booth D-08?",
       options: [
-        "your own risk",
-        "full price",
-        "no expense to you",
-        "half the cost"
+        "It is closer to Apex Sensing Corp.",
+        "It comes with free high-speed wired internet",
+        "It is a corner booth that allows easier load-in for a large wooden crate",
+        "It is inside the soundproof seminar hallway"
       ],
       correct: 2
     },
     {
-      q: "11. ...and feel free to call my direct line at (403) 555-0148 if (11) ______.",
+      q: "5. What does Claire ask to confirm regarding utilities?",
       options: [
-        "anything comes up",
-        "everything is locked",
-        "nothing changes",
-        "someone moves out"
+        "That they can be transferred from B-14 without an additional re-wiring fee",
+        "That Northern Edge Precision can upgrade to a 40-amp connection",
+        "That the organizers will reimburse her original internet payment",
+        "That utilities will be installed by Thursday morning instead of afternoon"
       ],
       correct: 0
+    },
+    {
+      q: "6. The phrase \"put everyone in an awkward spot\" in paragraph 3 is closest in meaning to:",
+      options: [
+        "Make the booths smaller than promised",
+        "Create an uncomfortable situation for both companies",
+        "Delay the delivery of display equipment",
+        "Move the exhibitors to a darker corner of the hall"
+      ],
+      correct: 1
+    },
+    {
+      q: "7. First, I can (7) ______ about the Live Industrial Demo Zone.",
+      options: [
+        "make things worse",
+        "put your mind at ease",
+        "cancel your booking",
+        "take the blame"
+      ],
+      correct: 1
+    },
+    {
+      q: "8. ...and somehow that (8) ______ when they upgraded their package last week.",
+      options: [
+        "paid off",
+        "stood out",
+        "slipped through the cracks",
+        "went as planned"
+      ],
+      correct: 2
+    },
+    {
+      q: "9. ...a local robotics startup (9) ______ late last night, and the online portal hasn’t refreshed yet.",
+      options: [
+        "snapped it up",
+        "turned it down",
+        "gave it away",
+        "put it off"
+      ],
+      correct: 0
+    },
+    {
+      q: "10. The only (10) ______ is that it’s 2 feet shallower (10'×8' instead of 10'×10')...",
+      options: [
+        "bonus",
+        "catch",
+        "rumour",
+        "discount"
+      ],
+      correct: 1
+    },
+    {
+      q: "11. ...and I’ll update your exhibitor badge packet and utility work order (11) ______.",
+      options: [
+        "last month",
+        "on occasion",
+        "right away",
+        "by accident"
+      ],
+      correct: 2
     }
   ]
 },
 {
   id: "t4",
-  title: "A Weekend Surprise and a Favour",
-  body: `Subject: You won’t believe my weekend (and a favour to ask)
+  title: "Quick Update About Next Week’s Pet Care Swap (Milo!)",
+  body: `Subject: Quick Update About Next Week’s Pet Care Swap (Milo!)
 
-Hi Priya,
+Hi Lauren,
 
-I hope your week has been calmer than mine. I have to tell you what happened, because I still can’t quite believe it.
+I hope your packing for the trip to Victoria is going smoothly! I’m writing to double-check the details for our pet care exchange next week while you’re away from Thursday, January 14, through Sunday, January 17—especially since an unexpected curveball just came up on my end that I want to be upfront about.
 
-Last Friday I drove out to Canmore to look at the cabin we were thinking of renting for the February team retreat. The owner, Mr. Haldane, had promised to leave the key in a lockbox by the door. When I arrived, the lockbox was empty, and his phone went straight to voicemail. Rather than make the three-hour drive back, I decided to wait.
+My sister called me late last night in a bit of a panic. She has to fly out to Winnipeg early Friday morning for a work emergency, and her regular dog sitter came down with the flu. She asked if I could watch her four-month-old golden retriever puppy, Biscuit, over that exact same weekend. Since she has no one else in town, I agreed to help out—but I immediately thought of Milo and how cautious he usually is around loud noises and unfamiliar animals.
 
-About two hours later, a woman pulled into the driveway and introduced herself as his daughter. She told me the cabin had been double-booked: a family from Calgary had arrived the night before, and her father, who was away on a fishing trip with no cell reception, had forgotten to update his calendar. She was extremely apologetic, and I was ready to head home empty-handed.
+Here’s my plan to keep things stress-free for him: I’ve already put up a tall pressure-mounted gate at the bottom of the stairs, and Biscuit will stay strictly in our main-floor kitchen and backyard during the day. That leaves the entire quiet upstairs—including the sunny guest bedroom where Milo loves to nap—completely dog-free. Still, since Milo tends to prefer his own territory, would you feel more comfortable having me keep him at your house instead and just popping over three times a day for feeding, litter box duty, and evening playtime?
 
-That’s when the twist happened. The father of the family staying in the cabin came out to see what the commotion was about, and invited me in for a coffee to warm up. We started chatting, and it turned out he was Greg Wilson, the regional manager at Northgate Supply, the client we’ve been trying to get a meeting with since September! After an hour of conversation about our services, he agreed to hear our full proposal this Monday at 9:00 a.m. at our office.
+On top of that, I remembered something from our last swap in October: the spare key you gave me stayed in my winter coat pocket, and I’m pretty sure my wife sent that coat to the dry cleaner last month without checking. I haven’t been able to turn it up in the mudroom drawer yet. If I still can’t find it by Tuesday evening, is there a backup key or lockbox code I should use?
 
-Here’s the problem. I’m supposed to be at the warehouse that morning for the annual inventory audit, and I can’t move it. So I was wondering if you could present the pricing section of the proposal on Monday. I would also be grateful if you could update the pricing spreadsheet on the shared drive with the new freight rates, since you know that file better than anyone.
+Finally, could you confirm whether Milo is still eating the same salmon wet food twice a day, or if the vet switched him to a prescription diet after his autumn checkup? I want to make sure everything is lined up before you head to the airport!
 
-I realize this is short notice, but this could be a huge contract for us. Let me know as soon as you can.
-
-Thanks a million,
-Marcus
+Best,
+Jason Park
+(403) 555-0128
 
 ---
 
 Reply Email (Questions 7–11)
-Subject: RE: You won’t believe my weekend (and a favour to ask)
+Subject: Re: Quick Update About Next Week’s Pet Care Swap (Milo!)
 
-Hi Marcus,
+Hi Jason,
 
-What a story! Only you could get locked out of a cabin and walk away with a (7) ______. Congratulations!
+First of all, thanks so much for being honest and giving me a heads-up right away—you definitely don’t need to worry about Biscuit! You’ll probably laugh when I tell you this, but Milo actually lived with my parents’ bouncy golden retriever for the first two years of his life. He acts shy when strangers ring the doorbell or the vacuum runs, yet strangely enough, he’s usually (7) ______ by gentle dogs.
 
-Unfortunately, I can’t present at 9:00 on Monday. I’m attending a training seminar in Edmonton, and I won’t be back in the office until about 11:30. I’m sorry, I know the timing is terrible.
+That said, moving him into a new house with a four-month-old puppy might still be overwhelming for just four days. Keeping Milo here at my place and dropping by three times a day would honestly be the easiest and safest option—especially since you’ll already (8) ______ chasing a puppy around!
 
-However, I don’t want to leave you (8) ______, so here’s what I can do. I’ll update the pricing spreadsheet with the new freight rates this evening and email it to you by noon tomorrow. I’d also suggest asking Jamal to present the pricing section. He helped me build those numbers last quarter, so he’ll be able to answer any (9) ______ questions. If Mr. Wilson wants to continue the conversation, I could join the meeting by video call after 11:30.
+I actually have a small scheduling twist on my end, too. The airline emailed this morning to say my Sunday afternoon return flight was cancelled due to aircraft maintenance, and they automatically rebooked me for Monday, January 18, landing at 10:30 PM. Any chance you could fit in one extra evening visit on Monday? If your schedule is tight, no problem—I can ask my downstairs tenant, Ben, to (9) ______ just that final feeding.
 
-By the way, my cousin runs a lodge near Banff, and it’s available the weekend of February 13. It sleeps twelve and costs $420 per night, with breakfast (10) ______. That might be a good backup for the retreat, but she needs an answer by Wednesday. Please let me know (11) ______ you would like me to ask her to hold it.
+As for the missing key, don’t sweat it! I replaced the front deadbolt with a keypad lock two weeks ago after the old cylinder froze solid during a cold snap. Since the battery drains fast in freezing weather, I also tucked a brass key inside the magnetic lockbox behind the blue ceramic planter on the porch. I’ll text you both codes on Wednesday night.
 
-Good luck on Monday!
+Milo is still on his regular salmon wet food (half a can at 7:30 AM and half at 6:00 PM), plus a scoop of dry kibble in the puzzle feeder. Quick tip: if you walk in and can’t find him anywhere, (10) ______—his new favourite hiding spot is inside the wicker laundry hamper in the bathroom!
 
-Priya`,
+To (11) ______ the extra Monday visit (and the last-minute puppy juggling act), I’d be happy to cover an extra weekend of dog-walking for Max in February. Let me know if Monday works, and I’ll leave the vet’s contact sheet on the kitchen counter.
+
+Thanks a million, Jason!
+
+Lauren Reid
+(403) 555-0175`,
   questions: [
     {
-      q: "1. Why did Marcus decide to wait at the cabin?",
+      q: "1. Why is Jason contacting Lauren before her trip?",
       options: [
-        "He did not want to drive three hours back",
-        "He had lost the keys to his car",
-        "He was told to wait by the owner’s daughter",
-        "He wanted to meet the family from Calgary"
+        "To cancel the pet care exchange for next weekend",
+        "To confirm arrangements and share a few unexpected complications",
+        "To ask Lauren to watch his sister’s puppy in Victoria",
+        "To let Lauren know that Milo got sick after his autumn checkup"
+      ],
+      correct: 1
+    },
+    {
+      q: "2. Why will Jason be looking after Biscuit?",
+      options: [
+        "His sister is going on a planned vacation to Winnipeg",
+        "Biscuit needs to be separated from Jason’s own dog, Max",
+        "His sister has a work emergency and her dog sitter is ill",
+        "Lauren asked him to socialize Milo with a young puppy"
+      ],
+      correct: 2
+    },
+    {
+      q: "3. How does Jason plan to keep Biscuit away from the upstairs if Milo stays at his house?",
+      options: [
+        "By keeping Biscuit inside a crate all weekend",
+        "By installing a tall pressure-mounted gate at the bottom of the stairs",
+        "By having his wife watch Biscuit in the backyard overnight",
+        "By leaving Milo in the mudroom during the day"
+      ],
+      correct: 1
+    },
+    {
+      q: "4. What likely happened to Lauren’s spare key from October?",
+      options: [
+        "Jason accidentally dropped it in Lauren’s backyard",
+        "It was probably left inside a winter coat taken to the dry cleaner",
+        "Jason’s sister borrowed it to enter the house early",
+        "It got stuck in the front deadbolt during a cold snap"
+      ],
+      correct: 1
+    },
+    {
+      q: "5. What alternative arrangement does Jason offer for Milo?",
+      options: [
+        "Leaving Milo at his own house and checking on him three times a day",
+        "Dropping Milo off at the veterinary clinic until Sunday",
+        "Asking Lauren’s neighbours to take Milo upstairs",
+        "Sending Milo to Winnipeg with Jason’s sister"
       ],
       correct: 0
     },
     {
-      q: "2. Who arrived at the cabin about two hours after Marcus?",
+      q: "6. The phrase \"an unexpected curveball\" in paragraph 1 is closest in meaning to:",
       options: [
-        "Mr. Haldane, returning from his trip",
-        "A woman who was the owner’s daughter",
-        "A manager from Northgate Supply",
-        "A neighbour with a spare key"
+        "A helpful suggestion from a neighbour",
+        "A surprising and inconvenient problem",
+        "A sports game scheduled for the weekend",
+        "A routine errand before a trip"
       ],
       correct: 1
     },
     {
-      q: "3. Why could Marcus not reach Mr. Haldane by phone?",
+      q: "7. He acts shy when strangers ring the doorbell or the vacuum runs, yet strangely enough, he’s usually (7) ______ by gentle dogs.",
       options: [
-        "His phone had been turned off for the winter",
-        "He was in a meeting with a client",
-        "He was on a fishing trip without cell reception",
-        "He was driving to the airport"
-      ],
-      correct: 2
-    },
-    {
-      q: "4. What did Greg Wilson agree to do after talking with Marcus?",
-      options: [
-        "Rent the cabin for the February retreat",
-        "Sign a contract with Marcus’s company immediately",
-        "Visit the warehouse on Friday",
-        "Listen to the full proposal on Monday morning"
-      ],
-      correct: 3
-    },
-    {
-      q: "5. Which task does Marcus ask Priya to complete on the shared drive?",
-      options: [
-        "Upload the inventory audit results",
-        "Add the new freight rates to the pricing spreadsheet",
-        "Replace the proposal with a shorter version",
-        "Delete the old client contact list"
+        "terrified",
+        "unfazed",
+        "annoyed",
+        "confused"
       ],
       correct: 1
     },
     {
-      q: "6. The phrase \"short notice\" in paragraph 5 is closest in meaning to:",
+      q: "8. ...especially since you’ll already (8) ______ chasing a puppy around!",
       options: [
-        "A written warning",
-        "A very polite request",
-        "Little time to prepare",
-        "A low price"
-      ],
-      correct: 2
-    },
-    {
-      q: "7. ...walk away with a (7) ______. Congratulations!",
-      options: [
-        "client meeting",
-        "parking ticket",
-        "free vacation",
-        "full refund"
+        "have your hands full",
+        "call it a day",
+        "keep a low profile",
+        "lose your temper"
       ],
       correct: 0
     },
     {
-      q: "8. ...I don’t want to leave you (8) ______, so here’s what I can do.",
+      q: "9. ...I can ask my downstairs tenant, Ben, to (9) ______ just that final feeding.",
       options: [
-        "ahead",
-        "stuck",
-        "curious",
-        "early"
+        "put off",
+        "cover",
+        "avoid",
+        "cancel"
       ],
       correct: 1
     },
     {
-      q: "9. ...he’ll be able to answer any (9) ______ questions.",
+      q: "10. Quick tip: if you walk in and can’t find him anywhere, (10) ______—his new favourite hiding spot is inside the wicker laundry hamper in the bathroom!",
       options: [
-        "empty",
-        "silent",
-        "tough",
-        "cheap"
+        "call the vet",
+        "lock the door",
+        "don’t panic",
+        "grab a leash"
       ],
       correct: 2
     },
     {
-      q: "10. ...costs $420 per night, with breakfast (10) ______.",
+      q: "11. To (11) ______ the extra Monday visit (and the last-minute puppy juggling act), I’d be happy to cover an extra weekend of dog-walking for Max in February.",
       options: [
-        "refused",
-        "delayed",
-        "forgotten",
-        "included"
-      ],
-      correct: 3
-    },
-    {
-      q: "11. Please let me know (11) ______ you would like me to ask her to hold it.",
-      options: [
-        "whether",
-        "unless",
-        "although",
-        "because"
+        "make up for",
+        "run out of",
+        "look down on",
+        "give up on"
       ],
       correct: 0
     }
@@ -622,447 +638,792 @@ Priya`,
 },
  {
   id: "t5",
-  title: "Water Damage and a Place to Stay",
-  body: `Subject: Total chaos at my place (need your advice)
+  title: "Membership Inquiry – Winter Season & Equipment Questions",
+  body: `Subject: Membership Inquiry – Winter Season & Equipment Questions
 
-Hi Daniel,
+Dear Ms. Kowalski,
 
-Sorry I've been out of touch. The last few days have been completely insane, and I need to tell you everything.
+I came across a poster for the Riverbend Shutterbugs Photography Club on the bulletin board at the public library last week, and I’m very interested in joining for the upcoming winter season. Before I submit the $65 annual membership form, I have a few quick questions—along with one slightly unusual situation I wanted to check on first.
 
-On Tuesday night I came home from work around eight and noticed a damp patch spreading across my bedroom ceiling. At first I assumed it was condensation, so I went to bed. At about 3:00 a.m., I woke up to the sound of dripping, and by the time I turned on the light, water was pouring through the ceiling directly onto my bed. I grabbed my laptop and ran upstairs to the apartment above mine.
+I’ve been taking photos casually for about three years, mostly landscapes and street scenes around town. Back in September, I inherited my grandfather’s old 35mm manual film camera (a Pentax K1000) along with a box of expired black-and-white film rolls. I also picked up a secondhand digital mirrorless camera last month to practice with, so I’ve been bouncing between both formats. Since your poster mentioned that the club focuses on “digital workflow and editing nights,” I wanted to make sure film shooters are welcome—and that I wouldn’t feel out of place bringing negatives and printed snapshots instead of Lightroom files.
 
-That's where the story gets strange. The tenant upstairs, Mr. Eriksen, answered the door in a bathrobe, completely calm, and said he had no idea there was a problem. It turned out he had fallen asleep while filling his bathtub, which was something he does every night, and the overflow drain was blocked. He was so embarrassed that he offered to pay for everything on the spot, which I wasn't expecting at all.
+I also noticed on your website that bi-weekly critiques take place on Tuesday evenings from 7:00 to 9:00 PM at the Cedarbrook Community Hall. I normally finish my late shift at 6:45 PM across town, which means I might occasionally slip in ten or fifteen minutes late. Would that disrupt the photo critique sessions?
 
-The next morning, the building manager sent an inspector, who told me the damage is worse than we thought. The bedroom ceiling has to be replaced, and the flooring will need to dry for at least ten days before anyone can touch it. In the meantime, I can't sleep in the apartment because of the mould risk. My insurance agent says the claim could take two weeks to be approved.
+Finally, the poster mentioned an annual “Winter Glow” charity photo exhibition in late February. Even though I’d be brand new to the club, I’d love to know whether first-year members can submit a print or help out behind the scenes with framing and setup. I have plenty of spare time on weekends and would gladly volunteer to get to know the group faster.
 
-So here's my question. I know you have a spare room, and I was wondering if I could stay with you for about two weeks, starting this Saturday. I promise to keep out of your way, and I'd be happy to cook dinner a few times a week to make up for it. Also, would you mind if my sister dropped off a couple of boxes of my things at your place on Friday afternoon, since you're closer to her office?
+Thank you for your time, and I look forward to hearing from you!
 
-I'd completely understand if it's not a good time.
-
-Thanks,
-Sofia
+Best regards,
+Trevor Lin
+(403) 555-0146
 
 ---
 
 Reply Email (Questions 7–11)
-Subject: RE: Total chaos at my place (need your advice)
+Subject: Re: Membership Inquiry – Winter Season & Equipment Questions
 
-Hi Sofia,
+Hi Trevor,
 
-I can't believe it! I'm glad you got out safely, and that your laptop (7) ______. Mr. Eriksen sounds like a character.
+Welcome! We’re always thrilled to hear from new photographers—and you definitely wouldn’t feel out of place with a Pentax K1000. In fact, there’s a fun coincidence you’ll enjoy: over the past year, nearly a third of our digital regulars caught the “analog bug” and started (7) ______ vintage film cameras. Our club president just secured a grant last month to reopen the tiny basement darkroom at our meeting venue, so we’re launching a monthly film-developing and contact-sheet workshop in January. (Just a heads-up: expired film can give unpredictable results, so bring one fresh roll along to your first workshop (8) ______!)
 
-I wish I could say yes, but my spare room won't work this month. My parents are arriving from Winnipeg on the 23rd and staying through New Year's, so the room will be occupied. I'm really sorry. I feel awful saying no.
+As for the schedule and location, I’m glad you checked with me—our website is slightly out of date because our volunteer webmaster has been travelling for work. Starting January 12, we’re officially moving meetings to Wednesday evenings (7:00 to 9:00 PM) at the Heritage Arts Centre (Room 204, 512 River Street), right across from the train bridge. Hopefully, Wednesday makes your commute much easier! Even if you do ever sneak in ten minutes late, it’s totally fine—we spend the first fifteen minutes grabbing coffee, chatting, and pinning prints onto the display boards before any critiques begin.
 
-That said, I don't want you to be (8) ______, so let me suggest a few things. First, you're welcome to leave your boxes at my place on Friday. There's plenty of room in the garage, and I'll be home all afternoon. Second, my friend Elena has a studio apartment near the university that she's not using over the holidays because she's visiting family in Italy. I mentioned your situation to her last night, and she said you could stay there for about three weeks for just the cost of utilities. She needs to know by Monday, so give her a call as soon as you can.
+Regarding the “Winter Glow” charity exhibition, not only are new members welcome to submit, we also created a dedicated “First Frame” category specifically for anyone who joined within the past six months. Submissions are (9) ______ at two matted 8"×10" prints per person, and the deadline is February 5. We’d also gratefully accept your help setting up display lighting the Saturday before the opening!
 
-Finally, call your insurance company again. Many policies cover temporary accommodation when an apartment becomes (9) ______, so you might be able to get a hotel paid for. My neighbour went through something similar last spring, and the insurer covered (10) ______ of it.
+If you’d like to (10) ______ before paying the $65 fee, feel free to drop in as a free guest at our casual New Year’s Kickoff & Photo Walk this coming Saturday, January 9, at 10:00 AM, meeting outside the downtown bakery on Main Street. Bring whichever camera you feel like carrying—and dress warmly!
 
-Let me know how it goes, and come over for dinner on Sunday if you're free. You can tell me the rest of the story, (11) ______ you have the energy.
+Let me know if you’d like me to (11) ______ for the walk or send over the updated digital registration form.
 
-Daniel`,
+Warm regards,
+Nadia Kowalski
+Membership Coordinator
+Riverbend Shutterbugs Photography Club
+(403) 555-0182`,
   questions: [
     {
-      q: "1. What did Sofia notice when she came home on Tuesday evening?",
+      q: "1. What is the main purpose of Trevor’s email?",
       options: [
-        "Water pouring onto her bed",
-        "A damp patch on her bedroom ceiling",
-        "A note from the building manager",
-        "A flooded kitchen floor"
+        "To apply for a volunteer coordinator role at the library",
+        "To ask questions about membership, equipment, and meetings before joining",
+        "To sell his grandfather’s vintage Pentax K1000 camera to a club member",
+        "To submit his black-and-white prints for the “Winter Glow” exhibition"
       ],
       correct: 1
     },
     {
-      q: "2. What did Sofia take with her when she ran upstairs?",
+      q: "2. Why is Trevor unsure about bringing his film camera to club meetings?",
       options: [
-        "Her laptop",
-        "Her insurance papers",
-        "A bucket and a mop",
-        "Her phone charger"
-      ],
-      correct: 0
-    },
-    {
-      q: "3. Why was the bathtub in Mr. Eriksen's apartment overflowing?",
-      options: [
-        "The tap was broken and could not be turned off",
-        "A pipe in the wall had burst",
-        "He fell asleep and the overflow drain was blocked",
-        "He was away and had left the water running"
-      ],
-      correct: 2
-    },
-    {
-      q: "4. How long will the flooring need to dry before it can be touched?",
-      options: [
-        "Two days",
-        "One week",
-        "Two weeks",
-        "At least ten days"
-      ],
-      correct: 3
-    },
-    {
-      q: "5. According to Sofia, how long might the insurance claim take?",
-      options: [
-        "A few hours",
-        "About two weeks",
-        "Almost a month",
-        "Until the new year"
+        "He does not know how to load black-and-white film",
+        "The club poster emphasized digital editing rather than film photography",
+        "His secondhand mirrorless camera is currently broken",
+        "The club charges an extra fee for film photographers"
       ],
       correct: 1
     },
     {
-      q: "6. The phrase \"on the spot\" in paragraph 3 is closest in meaning to:",
+      q: "3. Why might Trevor sometimes arrive late to the Tuesday meetings?",
       options: [
-        "At the scene of the accident",
-        "After careful thought",
-        "Immediately",
-        "With a small stain"
+        "He takes a photography class at the library until 7:00 PM",
+        "Public transit does not run to Cedarbrook Community Hall after 6:00 PM",
+        "His work shift ends at 6:45 PM on the other side of town",
+        "He needs extra time to develop his film rolls before each session"
       ],
       correct: 2
     },
     {
-      q: "7. ...and that your laptop (7) ______.",
+      q: "4. What did Trevor ask regarding the “Winter Glow” charity exhibition?",
       options: [
-        "survived",
-        "expired",
-        "traveled",
-        "belonged"
-      ],
-      correct: 0
-    },
-    {
-      q: "8. ...I don't want you to be (8) ______, so let me suggest a few things.",
-      options: [
-        "famous",
-        "stuck",
-        "careful",
-        "generous"
+        "Whether he can buy tickets in advance for his family",
+        "Whether new members may submit work or assist with setup",
+        "Whether the club provides free framing for expired film prints",
+        "Whether the exhibition has been moved to late March"
       ],
       correct: 1
     },
     {
-      q: "9. ...when an apartment becomes (9) ______, so you might be able to get a hotel paid for.",
+      q: "5. Which statement about Trevor’s photography experience is TRUE?",
       options: [
-        "crowded",
-        "affordable",
-        "unliveable",
-        "decorated"
+        "He has been working as a professional portrait photographer for three years",
+        "He has only ever used digital mirrorless cameras",
+        "He currently uses both a vintage film camera and a digital camera",
+        "He inherited a collection of Lightroom presets from his grandfather"
       ],
       correct: 2
     },
     {
-      q: "10. ...the insurer covered (10) ______ of it.",
+      q: "6. The phrase \"feel out of place\" in paragraph 2 is closest in meaning to:",
       options: [
-        "none",
-        "half",
-        "few",
-        "all"
-      ],
-      correct: 3
-    },
-    {
-      q: "11. You can tell me the rest of the story, (11) ______ you have the energy.",
-      options: [
-        "if",
-        "unless",
-        "while",
-        "since"
+        "Feel uncomfortable because you don’t fit in",
+        "Get lost trying to find the meeting room",
+        "Run out of film during an event",
+        "Forget to bring your membership form"
       ],
       correct: 0
+    },
+    {
+      q: "7. ...nearly a third of our digital regulars caught the “analog bug” and started (7) ______ vintage film cameras.",
+      options: [
+        "throwing away",
+        "dusting off",
+        "turning down",
+        "breaking up"
+      ],
+      correct: 1
+    },
+    {
+      q: "8. ...bring one fresh roll along to your first workshop (8) ______!",
+      options: [
+        "just in case",
+        "by mistake",
+        "on purpose",
+        "out of order"
+      ],
+      correct: 0
+    },
+    {
+      q: "9. Submissions are (9) ______ at two matted 8\"×10\" prints per person, and the deadline is February 5.",
+      options: [
+        "increased",
+        "ignored",
+        "capped",
+        "borrowed"
+      ],
+      correct: 2
+    },
+    {
+      q: "10. If you’d like to (10) ______ before paying the $65 fee, feel free to drop in as a free guest...",
+      options: [
+        "test the waters",
+        "call it a day",
+        "lose track of time",
+        "change your mind"
+      ],
+      correct: 0
+    },
+    {
+      q: "11. Let me know if you’d like me to (11) ______ for the walk or send over the updated digital registration form.",
+      options: [
+        "cancel your spot",
+        "save you a spot",
+        "charge you twice",
+        "move the date"
+      ],
+      correct: 1
     }
   ]
 },
+{
+  id: "t6",
+  title: "A Secret Hidden in a Piano",
+  body: `Subject: You won't believe what was hidden in my new piano
 
-  {
-    id: "t6",
-    title: "The Benefits of Volunteering",
-    body: `Every year, millions of people give their time to help others without receiving payment. Volunteers work in food banks, hospitals, animal shelters, and youth programs. Although their efforts are usually described as a gift to the community, research suggests that volunteers also gain a great deal themselves.
+Hi Hannah,
 
-One benefit is the opportunity to develop new skills. A person who helps organize a charity event, for example, may learn how to manage a schedule, communicate with strangers, and solve unexpected problems. Many employers value these abilities, and some job seekers include volunteer work on their résumés to show initiative.
+Sit down before you read this, because I'm still shaking my head.
 
-Volunteering can also improve a person's sense of well-being. Surveys show that people who help others regularly often report feeling more connected to their neighbourhood. For those who have recently moved to a new city, volunteering can be an easy way to meet people who share similar interests.
+Last Saturday I went to an estate sale in Red Deer, mostly to look for a bookshelf. Instead, I came home with an old upright piano. The family wanted everything gone by Sunday, so they let it go for $150. My neighbours helped me carry it into the garage.
 
-However, volunteering is not always easy. Some organizations expect a regular commitment, which can be difficult for people with busy schedules. Others do not provide enough training, leaving new volunteers unsure about what to do. As a result, some people stop participating after only a few weeks.
+On Sunday morning I was cleaning the keys when I noticed an envelope taped to the underside of the lid. Inside were a small brass key and a note in neat handwriting: "For whoever loves this piano enough to look closer." There was also a ticket stub from a jazz concert in Edmonton in 1974.
 
-Experts suggest that anyone interested in volunteering should start small. Choosing a cause that feels personally meaningful and asking about the time required can prevent disappointment. Even a few hours each month can make a difference, both to the organization and to the volunteer.`,
-    questions: [
-      {
-        q: "Engaging in unpaid community service serves as a practical platform for participants primarily because:",
-        options: [
-          "It yields direct monetary incentives for career advancement.",
-          "It cultivates transferable competencies sought after by hiring managers.",
-          "It grants guaranteed employment contracts within non-profit sectors.",
-          "It replaces the need for formal academic or professional credentials."
-        ],
-        correct: 1
-      },
-      {
-        q: "Regarding individuals relocating to unfamiliar urban areas, civic engagement functions as:",
-        options: [
-          "An effective channel for fostering localized social integration with like-minded peers.",
-          "A compulsory civic duty required for permanent residential settlement.",
-          "A strategy designed primarily to lower personal living expenditures.",
-          "An alternative method to secure affordable permanent housing."
-        ],
-        correct: 0
-      },
-      {
-        q: "In paragraph four, the noun 'commitment' denotes:",
-        options: [
-          "A binding obligation to dedicate time consistently",
-          "A formal performance evaluation conducted by supervisors",
-          "A temporary departure from routine responsibilities",
-          "A financial contribution pledge toward organizational goals"
-        ],
-        correct: 0
-      },
-      {
-        q: "Premature withdrawal among novice volunteers is largely attributed to:",
-        options: [
-          "Inadequate initial orientation alongside strict scheduling expectations.",
-          "Sudden geographical relocation mandated by host organizations.",
-          "Excessive financial burdens associated with unpaid labor.",
-          "Strict regulatory bans prohibiting long-term volunteer involvement."
-        ],
-        correct: 0
-      },
-      {
-        q: "Which proposition reflects the strategy advocated by specialists for prospective volunteers?",
-        options: [
-          "Gradually initiating participation aligned with personal values to avoid burnout.",
-          "Exclusively committing to large-scale international non-governmental agencies.",
-          "Committing to daily operational shifts to maximize personal well-being.",
-          "Refraining from requesting details regarding time requirements."
-        ],
-        correct: 0
-      },
-      {
-        q: "What can be inferred about employers' perceptions of candidates with volunteer experience?",
-        options: [
-          "They interpret it as evidence of proactivity and adaptable problem-solving capability.",
-          "They assume such candidates lack competitive professional drive.",
-          "They prioritize unpaid work experience over all technical qualifications.",
-          "They view community service as a distraction from core job duties."
-        ],
-        correct: 0
-      }
-    ]
-  },
-  {
-  "id": "t7",
-  "title": "The Convenience of Grocery Delivery",
-  "body": "Online grocery delivery has changed the way many people shop for food. Instead of driving to a store, customers can choose products on a website or app, and the order arrives at their door within a few hours. This service is especially helpful for people who are busy, have limited mobility, or do not own a car.\n\nMany customers also say that online shopping helps them stay within their budget. When they shop in a store, they often notice extra items near the checkout and add them to the cart. At home, they can review their list calmly and remove anything they do not need before placing the order.\n\nNevertheless, there are some disadvantages. Delivery fees can quickly add up, particularly for small orders. Some customers also complain that they cannot inspect fresh products themselves. A shopper may prefer to choose ripe fruit or check the date on a carton of milk, but with a delivery service, a store employee makes those decisions. In response, a number of platforms now allow customers to leave specific instructions or rate the quality of the items they receive.\n\nSubstitutions can cause frustration as well. If an item is out of stock, the store may send a similar product instead. Sometimes the replacement is acceptable, but at other times it is not what the customer wanted. Most services now allow shoppers to refuse substitutions in advance, which helps to reduce this problem.\n\nOverall, grocery delivery has become a practical option rather than a luxury. Many people use it only occasionally — for example when the weather is bad or when they are unwell — and continue to visit stores for fresh items they prefer to select themselves. This combination allows them to enjoy the convenience of delivery while still keeping control over the products they value most.",
-  "questions": [
+I couldn't stop thinking about it, so on Monday I took the key to my bank. The teller recognized it immediately. It belongs to a safety deposit box at a branch downtown, registered to someone named Eleanor Voss. The manager couldn't tell me anything else, but she gave me the phone number of the lawyer handling Ms. Voss's estate.
+
+Here's where it gets stranger. The lawyer told me Eleanor Voss was a well-known jazz pianist in the 1970s who suddenly disappeared from public life in 1984. She died last year and apparently had no family. The lawyer has been trying to open the box for months, but the bank requires the key, and nobody could find it. He has booked a meeting at the bank this Thursday at 10:00 a.m. and asked me to attend, since I'm now the person holding it.
+
+To complicate things, a man phoned me on Tuesday offering $3,000 for the piano, no questions asked. I never told anyone I owned it, so I have no idea how he got my number.
+
+I have two favours to ask. Could you lend me your truck on Wednesday evening so I can move the piano to a storage unit until this is sorted out? Also, you have access to the newspaper archive at your office. Would you mind searching for anything about Eleanor Voss?
+
+Thanks so much,
+Tom
+
+---
+
+Reply Email (Questions 7–11)
+Subject: RE: You won't believe what was hidden in my new piano
+
+Hi Tom,
+
+This is the best email I've received all year! I read it twice at my desk and then made my coworkers read it too.
+
+The truck is yours on Wednesday, but there's one (7) ______. My brother is moving apartments that night, so I need it back by 9:00 p.m. That should give you enough time if you load it right after work. I'd ask a neighbour to help you lift it again, because those old pianos (8) ______ a ton.
+
+I also did the archive search during my lunch break, and I found something interesting. In 1983, a local paper wrote about Eleanor Voss recording an album with a small studio on Whyte Avenue. The article says the recording was never released and the master tapes were (9) ______ when the studio shut down. If whatever is in that box has anything to do with those tapes, it could be worth far more than a piano.
+
+That makes me very suspicious of the man who called you. I'd say no to him, and I wouldn't tell him where the piano (10) ______. Also, ask the lawyer to put everything in writing before Thursday, including what happens to the contents of the box.
+
+Unfortunately, I can't come on Thursday because I'm presenting at our quarterly meeting at 10:00. My brother Kamal is free all day, though, and he's very good at (11) ______ details. He'd be happy to go with you as a second witness.
+
+Please send me a photo of the note and the ticket stub tonight. I'd like to show them to a friend at the university music library.
+
+Hannah`,
+  questions: [
     {
-      "q": "E-grocery platforms primarily offer enhanced utility to consumers who:",
-      "options": [
-        "Face physical constraints or severe time limitations regarding store visits.",
-        "Seek exclusive access to imported artisanal food products.",
-        "Intend to eliminate all personal contact with retail staff.",
-        "Wish to secure wholesale commercial volume discounts."
+      q: "1. How much did Tom pay for the piano?",
+      options: [
+        "$3,000",
+        "$150",
+        "$1,500",
+        "Nothing, it was a gift"
       ],
-      "correct": 0
+      correct: 1
     },
     {
-      "q": "Digital order curation supports fiscal discipline mainly by:",
-      "options": [
-        "Mitigating exposure to point-of-sale impulse merchandise.",
-        "Guaranteeing lower base prices than brick-and-mortar outlets.",
-        "Waiving service charges on low-volume transactions.",
-        "Providing automatic government food subsidy credits."
+      q: "2. Which item was NOT inside the envelope Tom found?",
+      options: [
+        "A small brass key",
+        "A handwritten note",
+        "A ticket stub from a concert",
+        "A photograph of Eleanor Voss"
       ],
-      "correct": 0
+      correct: 3
     },
     {
-      "q": "A notable operational drawback of doorstep fulfillment cited in the passage is:",
-      "options": [
-        "The delegation of perishable item quality assessment to store personnel.",
-        "The total prohibition of digital payment methods across platforms.",
-        "An inherent delay requiring several business days for order dispatch.",
-        "Frequent structural errors in electronic billing records."
+      q: "3. What does the brass key open?",
+      options: [
+        "A door at the estate sale house",
+        "A compartment inside the piano",
+        "A safety deposit box at a downtown bank",
+        "A storage unit in Red Deer"
       ],
-      "correct": 0
+      correct: 2
     },
     {
-      "q": "In the context of the fourth paragraph, the term 'substitutions' pertains to:",
-      "options": [
-        "Alternative items fulfilled when original stock is depleted",
-        "Promotional price reductions applied to recurring purchases",
-        "Coupled delivery personnel assigned to heavy orders",
-        "Adjustments made to store operating hours during peak periods"
+      q: "4. Why has the lawyer been unable to open the box for months?",
+      options: [
+        "The bank was closed for renovations",
+        "Nobody could find the key",
+        "Ms. Voss's family refused permission",
+        "The manager lost the paperwork"
       ],
-      "correct": 0
+      correct: 1
     },
     {
-      "q": "The concluding paragraph indicates that the prevalent pattern among modern consumers is to:",
-      "options": [
-        "Adopt a hybrid approach, combining digital delivery with selective in-person buying.",
-        "Transition entirely to automated digital fulfillment for all dietary needs.",
-        "Restrict e-commerce purchases strictly to non-perishable household items.",
-        "Utilize fulfillment services exclusively during severe winter weather events."
+      q: "5. When did Eleanor Voss disappear from public life?",
+      options: [
+        "In 1974",
+        "In 1983",
+        "Last year",
+        "In 1984"
       ],
-      "correct": 0
+      correct: 3
     },
     {
-      "q": "What can be inferred about the evolution of user controls in grocery delivery apps?",
-      "options": [
-        "Platforms have adapted to customer feedback by offering options to decline unwanted item replacements.",
-        "Companies have removed substitution policies to cut operational costs.",
-        "Delivery platforms now compel users to accept any available alternative.",
-        "Retailers have standardized product selection to eliminate out-of-stock occurrences."
+      q: "6. The phrase \"no questions asked\" in paragraph 6 is closest in meaning to:",
+      options: [
+        "Without needing any explanation",
+        "After a long discussion",
+        "With a written guarantee",
+        "Only if Tom agreed to a test"
       ],
-      "correct": 0
+      correct: 0
+    },
+    {
+      q: "7. ...but there's one (7) ______.",
+      options: [
+        "surprise",
+        "ticket",
+        "condition",
+        "receipt"
+      ],
+      correct: 2
+    },
+    {
+      q: "8. ...because those old pianos (8) ______ a ton.",
+      options: [
+        "borrow",
+        "weigh",
+        "repair",
+        "sound"
+      ],
+      correct: 1
+    },
+    {
+      q: "9. ...the master tapes were (9) ______ when the studio shut down.",
+      options: [
+        "praised",
+        "tuned",
+        "borrowed",
+        "lost"
+      ],
+      correct: 3
+    },
+    {
+      q: "10. ...I wouldn't tell him where the piano (10) ______.",
+      options: [
+        "is",
+        "are",
+        "be",
+        "been"
+      ],
+      correct: 0
+    },
+    {
+      q: "11. ...he's very good at (11) ______ details.",
+      options: [
+        "forgetting",
+        "ignoring",
+        "noticing",
+        "hiding"
+      ],
+      correct: 2
+    }
+  ]
+},
+ {
+  id: "t7",
+  title: "A Theft at the Theatre",
+  body: `Subject: Someone is stealing from the theatre (and I think I know who)
+
+Hi Owen,
+
+I know we haven't talked since the summer, but you're the only person I trust with this, so please keep it between us.
+
+You remember that I volunteer as the props manager at the Riverside Community Theatre. For the past month, small items have been disappearing from the storage room: a silver candlestick, a leather-bound book, and last week, the antique pocket watch we use in our Christmas production. The board assumed that we were just misplacing things, but I kept a careful inventory, and I'm certain they were taken.
+
+So I set a trap. On Monday, I marked the remaining valuable items with an invisible ink pen that glows under ultraviolet light. Then on Wednesday I visited three pawn shops downtown with a small UV flashlight. At the second one, I spotted a faint glow on a brass compass that had been on our shelf only days earlier. The owner showed me the sales record, and the seller had signed in as Walter Dunmore, our volunteer treasurer for the past eleven years!
+
+I could hardly believe it. Walter is the last person I would suspect. He is the one who always stays late to lock up, so he has a key to the storage room. However, when I confronted him quietly after rehearsal, he looked genuinely shocked and said he was in Vancouver visiting his sister on the day the compass was sold. He even showed me a boarding pass.
+
+Now I don't know what to think. The theatre has a single security camera pointed at the storage room door, and I have a copy of last Friday's footage on a USB drive. I can see someone in a grey coat taking a box out of the room at 9:40 p.m., but the face is hidden. I've watched it twenty times, and I can't tell who it is.
+
+You work in IT, so could you look at the video and see if you can find anything I missed? I'd also be grateful if you could cover my shift at the box office this Friday, because I want to go to the police station that afternoon.
+
+The gala is on Saturday night, and we absolutely cannot lose the pocket watch before then.
+
+Thank you,
+Leila
+
+---
+
+Reply Email (Questions 7–11)
+Subject: RE: Someone is stealing from the theatre (and I think I know who)
+
+Hi Leila,
+
+Of course I'll help. This is far more (7) ______ than anything I've worked on at the office this year.
+
+I looked at the footage last night, and I found something strange. The timestamp in the corner says Friday, but the file information says it was recorded on Thursday. It turns out that your camera's clock is exactly one day (8) ______. That means the person in the grey coat wasn't there on Friday. It was Thursday at 9:40 p.m. Walter's boarding pass shows he flew out on Thursday morning, so he couldn't have been in the building at all.
+
+There's something else, too. At the very end of the video, the person adjusts the coat sleeve with their left hand while holding the box in their right. I checked the photos from your fall fundraiser on the theatre's website, and Walter is clearly left-handed, which actually fits, but he wears a navy jacket in every photo. I think someone borrowed or (9) ______ his look to make him the suspect. Who else has access to the storage room keys, and who might want you to blame Walter?
+
+Unfortunately, I can't cover your Friday shift. I'm driving my parents to the airport that afternoon, and I won't be back until six. Maybe you could ask Camille, who works with you on weekends.
+
+My advice is to go to the police on Friday, as you planned, and bring the USB drive along with the pawn shop receipt. Also, ask the pawn shop owner to hold the compass and anything else that glows. Most shops keep items for thirty days before (10) ______ them, so there's no need to buy anything back yet.
+
+Don't tell anyone else about the camera clock (11) ______ the police have seen the footage.
+
+Owen`,
+  questions: [
+    {
+      q: "1. How long have items been disappearing from the storage room?",
+      options: [
+        "For about a week",
+        "Since the summer",
+        "For the past month",
+        "Since last Christmas"
+      ],
+      correct: 2
+    },
+    {
+      q: "2. Which item went missing most recently?",
+      options: [
+        "A silver candlestick",
+        "A leather-bound book",
+        "A brass compass",
+        "An antique pocket watch"
+      ],
+      correct: 3
+    },
+    {
+      q: "3. How long has Walter Dunmore been the theatre's treasurer?",
+      options: [
+        "Eleven years",
+        "One year",
+        "Since the summer",
+        "Thirty years"
+      ],
+      correct: 0
+    },
+    {
+      q: "4. Why does Walter have a key to the storage room?",
+      options: [
+        "He is the props manager",
+        "He owns the building",
+        "He always stays late to lock up",
+        "He works at the box office"
+      ],
+      correct: 2
+    },
+    {
+      q: "5. What can Leila see in the security footage?",
+      options: [
+        "Walter carrying the compass",
+        "A person in a grey coat carrying a box, face hidden",
+        "A group of volunteers leaving together",
+        "An empty room with the door open"
+      ],
+      correct: 1
+    },
+    {
+      q: "6. The phrase \"set a trap\" in paragraph 3 is closest in meaning to:",
+      options: [
+        "Hid an item to surprise a friend",
+        "Locked the storage room",
+        "Prepared a plan to catch someone",
+        "Asked the board for help"
+      ],
+      correct: 2
+    },
+    {
+      q: "7. This is far more (7) ______ than anything I've worked on at the office this year.",
+      options: [
+        "expensive",
+        "sudden",
+        "careful",
+        "exciting"
+      ],
+      correct: 3
+    },
+    {
+      q: "8. ...your camera's clock is exactly one day (8) ______.",
+      options: [
+        "ahead",
+        "behind",
+        "apart",
+        "away"
+      ],
+      correct: 0
+    },
+    {
+      q: "9. I think someone borrowed or (9) ______ his look to make him the suspect.",
+      options: [
+        "forgot",
+        "sold",
+        "copied",
+        "cleaned"
+      ],
+      correct: 2
+    },
+    {
+      q: "10. Most shops keep items for thirty days before (10) ______ them.",
+      options: [
+        "reselling",
+        "announcing",
+        "thanking",
+        "locking"
+      ],
+      correct: 0
+    },
+    {
+      q: "11. Don't tell anyone else about the camera clock (11) ______ the police have seen the footage.",
+      options: [
+        "because",
+        "until",
+        "unless",
+        "although"
+      ],
+      correct: 1
     }
   ]
 },
 {
   id: "t8",
-  title: "Starting a Home Compost",
-  body: `Composting is the process of turning food scraps and garden waste into rich soil. Instead of sending banana peels, coffee grounds, and leaves to a landfill, people collect them in a bin and allow them to break down naturally. The finished compost can then be used to improve the soil in a garden or in flower pots.
+  title: "A Stolen Painting and an Anonymous Tip",
+  body: `Subject: My first big case (and I'm completely stuck)
 
-Starting a compost bin is not complicated, but it does require some attention. Experts recommend mixing two types of material. "Green" materials, such as vegetable scraps and fresh grass, provide moisture and nutrients. "Brown" materials, such as dry leaves and paper, add structure and help air move through the pile. When these two types are balanced, the compost decomposes more quickly.
+Hi Sam,
 
-There are also items that should be avoided. Meat, dairy products, and oily foods can create unpleasant smells and attract animals such as rats or raccoons. For this reason, many beginners are advised to compost only plant-based waste at first.
+I hope Calgary has been treating you well since your transfer. I wish you were still at our station, because I could really use your help.
 
-Some people hesitate to begin because they live in apartments without gardens. Fortunately, small indoor containers are available, and some cities offer collection programs that take compost away for processing. Others share a bin with neighbours or bring their scraps to a community garden.
+Last Sunday morning, the owner of the Lakeview Art Gallery, Mrs. Fontaine, called us to report that a small oil painting, a landscape worth about $40,000, had disappeared overnight. Since I'm the only constable at the station with experience in property crime, my sergeant gave me the case. This is the first time I've led an investigation on my own, so I'm a bit nervous.
 
-Although composting takes a little effort, many people find it rewarding. It reduces the amount of garbage they throw away, and it provides free fertilizer for their plants. Over time, it can also change the way people think about waste, encouraging them to see leftovers as a resource instead of a problem.`,
+At first, it looked simple. The back door had been forced open, and there was a muddy boot print on the floor, size seven. The night guard, Mr. Calder, said he had been making his rounds and heard nothing. But here is the first strange thing: the gallery's alarm system was switched off at 11:15 p.m., and nobody has been able to explain who did it. The code is known to only three people: Mrs. Fontaine, Mr. Calder, and her nephew Julian, who manages the gift shop.
+
+Mr. Calder is an obvious suspect, but I'm not convinced. He wears size eleven boots, and he has worked there for fifteen years without a single complaint. Mrs. Fontaine was in Toronto at a conference, and I confirmed it with the hotel. Julian says he was at home, but he lives alone, so nobody can support his story.
+
+Then, on Tuesday, I received an anonymous phone call from a man who said, "Check who raised the insurance." I looked into it, and Mrs. Fontaine increased the painting's coverage by $15,000 just ten days before the break-in. When I asked her about it, she said that she had been advised to do so by Julian.
+
+I don't want to jump to conclusions, but I can't ignore it. Could you search the national database for stolen art and see if the painting has appeared anywhere? You have access to it, and I don't. I'd also like to ask whether you could trade shifts with me on Friday, because I have an appointment with the insurance investigator in the morning.
+
+Thanks for anything you can do,
+Ingrid
+
+---
+
+Reply Email (Questions 7–11)
+Subject: RE: My first big case (and I'm completely stuck)
+
+Hi Ingrid,
+
+It was great to hear from you, and congratulations on your first case. You sound like you're (7) ______ it well.
+
+I'm sorry, but I can't trade shifts with you on Friday. I've been called to testify in court that morning, and I don't know how long it will take. Maybe you could ask Constable Bergeron, who owes you a favour from the holiday party.
+
+On the database, I did the search over my lunch break, and I found a lead. I didn't find the painting, but a landscape matching your description was listed on an online auction site, based in Montreal, on Monday. The title was changed, and the photo was (8) ______ to hide the frame, but the brushwork is identical. The seller's account was created last week, and the email address attached to it contains Julian's last name.
+
+Don't call him yet. An email address alone isn't (9) ______, and if he is warned, the painting could disappear. The auction closes on Friday at noon, so you have very little (10) ______. I'd suggest speaking to your sergeant today about contacting the Montreal police and the auction company. They can freeze the listing and release the seller's details, but only with the proper paperwork.
+
+One more thing: that anonymous caller worries me. Whoever it was knew about the insurance, and that isn't common knowledge. It might be a former employee, or someone who wants Julian caught, or someone who wants you to chase the wrong person. Keep a record of the number he called from.
+
+Finally, apologize to Mr. Calder for the suspicion before the news leaks. A guard with fifteen years of loyal (11) ______ deserves that.
+
+Good luck, and keep me posted,
+Sam`,
   questions: [
     {
-      q: "The ultimate agricultural utility of organic waste processing lies in its ability to:",
+      q: "1. About how much was the stolen painting worth?",
       options: [
-        "Enhance soil fertility and structural quality for cultivation.",
-        "Sterilize indoor living environments against pests.",
-        "Produce fuel for domestic heating systems.",
-        "Manufacture durable outdoor garden furniture."
+        "$15,000",
+        "$4,000",
+        "$400,000",
+        "$40,000"
+      ],
+      correct: 3
+    },
+    {
+      q: "2. What was found on the floor of the gallery?",
+      options: [
+        "A broken lock",
+        "A dropped key",
+        "A muddy boot print",
+        "A torn glove"
+      ],
+      correct: 2
+    },
+    {
+      q: "3. Where was Mrs. Fontaine when the painting disappeared?",
+      options: [
+        "At a conference in Toronto",
+        "At home in bed",
+        "In the gift shop",
+        "On holiday in Calgary"
       ],
       correct: 0
     },
     {
-      q: "Carbon-rich 'brown' inputs play a critical operational role in a compost pile by:",
+      q: "4. Who is Julian?",
       options: [
-        "Facilitating structural aeration necessary for efficient breakdown.",
-        "Increasing moisture levels to accelerate bacterial growth.",
-        "Neutralizing all acidic compounds within organic refuse.",
-        "Deterring scavengers through strong chemical odor suppression."
+        "The night guard",
+        "Mrs. Fontaine's nephew",
+        "The insurance investigator",
+        "A constable at the station"
+      ],
+      correct: 1
+    },
+    {
+      q: "5. When was the painting's insurance coverage increased?",
+      options: [
+        "The morning after the theft",
+        "Last year",
+        "Ten days before the break-in",
+        "On the day of the anonymous call"
+      ],
+      correct: 2
+    },
+    {
+      q: "6. The phrase \"jump to conclusions\" in paragraph 6 is closest in meaning to:",
+      options: [
+        "Move to a new station",
+        "Decide too quickly without enough evidence",
+        "Ask the sergeant for permission",
+        "Finish the case as soon as possible"
+      ],
+      correct: 1
+    },
+    {
+      q: "7. You sound like you're (7) ______ it well.",
+      options: [
+        "handling",
+        "losing",
+        "dropping",
+        "selling"
       ],
       correct: 0
     },
     {
-      q: "The exclusion of animal-derived products from early-stage composting is recommended primarily to prevent:",
+      q: "8. ...the photo was (8) ______ to hide the frame.",
       options: [
-        "Noxious odorous emissions and pest infestation.",
-        "Excessive soil dehydration within plant beds.",
-        "The complete halt of organic decomposition.",
-        "Severe chemical corrosion of plastic containment units."
+        "framed",
+        "cropped",
+        "printed",
+        "sold"
       ],
-      correct: 0
+      correct: 1
     },
     {
-      q: "In paragraph four, the verb 'hesitate' indicates that prospective participants:",
+      q: "9. An email address alone isn't (9) ______.",
       options: [
-        "Show reluctance or uncertainty prior to initiating the practice",
-        "Act with excessive speed without prior planning",
-        "Refuse on principle to participate in environmental schemes",
-        "Demonstrate immediate confidence in managing organic waste"
+        "payment",
+        "secret",
+        "proof",
+        "trouble"
       ],
-      correct: 0
+      correct: 2
     },
     {
-      q: "Apartment dwellers lacking personal green spaces can overcome logistical barriers by:",
+      q: "10. The auction closes on Friday at noon, so you have very little (10) ______.",
       options: [
-        "Utilizing compact indoor vessels or municipal collection services.",
-        "Incinerating organic waste within residential spaces.",
-        "Relying exclusively on commercial synthetic fertilizers.",
-        "Transporting all domestic waste directly to regional landfills."
+        "space",
+        "paper",
+        "noise",
+        "time"
       ],
-      correct: 0
+      correct: 3
     },
     {
-      q: "What broader psychological shift does the author associate with sustained composting?",
+      q: "11. A guard with fifteen years of loyal (11) ______ deserves that.",
       options: [
-        "A transition from viewing discarded matter as trash to recognizing its value as a renewable resource.",
-        "A complete decline in personal grocery expenditure over time.",
-        "A growing distrust in municipal waste collection frameworks.",
-        "An inclination to avoid consuming fresh produce."
+        "travel",
+        "service",
+        "weather",
+        "noise"
       ],
-      correct: 0
+      correct: 1
     }
   ]
 },
 {
   id: "t9",
-  title: "Overcoming the Fear of Public Speaking",
-  body: `For many people, speaking in front of a group is one of the most stressful experiences imaginable. Their hearts beat faster, their hands shake, and their minds seem to go blank. Surveys often show that people fear public speaking more than many situations that are objectively more dangerous.
+  title: "Urgent Security Concern: Suspicious Activity on the EduTrack Homework App",
+  body: `Subject: Urgent Security Concern: Suspicious Activity on the EduTrack Homework App
 
-Psychologists explain that this reaction is connected to a natural worry about being judged. When we stand in front of an audience, we may assume that everyone is watching for mistakes. In reality, most listeners are focused on the message and are far less critical than the speaker imagines.
+Dear Mr. Chen,
 
-Preparation is one of the best ways to reduce anxiety. Speakers who practise their presentation several times usually feel more confident. Some experts advise rehearsing in front of a friend or recording yourself, so that you can notice habits such as speaking too quickly or looking at the floor.
+I’m writing to report some very strange activity on my son Leo’s account with the school’s new EduTrack Pro homework app. When the district rolled out the platform last month, we were assured that student data would be strictly protected. Over the past three days, however, I’ve uncovered three clues that make me worry someone else has secretly accessed his profile—or that the app itself has been compromised.
 
-Breathing techniques can also help. Taking slow, deep breaths before speaking lowers the heart rate and calms the body. Another useful strategy is to begin with a short personal story or a question for the audience, which can make the speaker feel more connected to the listeners.
+First, on Tuesday, November 17, I received a push notification congratulating Leo for submitting his Grade 7 algebra quiz with a score of 98%. The problem? The app’s timestamp clearly showed 3:14 AM. That’s physically impossible in our house: I unplug our basement router every night at 10:00 PM, and Leo’s phone sleeps on the kitchen counter until morning.
 
-Finally, it is important to remember that confidence usually grows with experience. A first speech may feel uncomfortable, but each additional one becomes easier. Many professional speakers admit that they still feel nervous before a presentation. The difference is that they have learned to use that energy to keep the talk lively instead of allowing it to stop them.`,
+Second, curious about what else might be in his account, I downloaded the PDF of a history summary marked “Submitted” under his name. Not only was it about an advanced topic his class hasn’t covered yet, but when I opened the document properties, the file’s metadata listed the original author as “K.V.”—initials that don’t match anyone in our family or Leo’s study group.
+
+To top it all off, this morning I got an automated security alert asking me to approve a “New Co-Guardian Device” linked to an unfamiliar email address (vance.home@mail.ca). I declined the request and changed Leo’s password right away, yet the app still says a second device is “pending verification.”
+
+Until your IT department confirms whether there’s a data breach or a hacker targeting student accounts, I’d prefer to pause Leo’s use of EduTrack Pro and have him hand in paper assignments instead. Could you please investigate the login records and let me know what you find before Friday, November 20?
+
+Sincerely,
+Hannah Morales
+Parent of Leo Morales (Grade 7, Room 204)
+(403) 555-0196
+
+---
+
+Reply Email (Questions 7–11)
+Subject: Re: Urgent Security Concern: Suspicious Activity on the EduTrack Homework App
+
+Dear Ms. Morales,
+
+Thank you for bringing this to our attention right away—and honestly, your attention to detail rivaled our IT specialist’s! I spent the afternoon pulling server logs and cross-checking classroom sign-out sheets, and I’m relieved to say there has been (7) ______ or outside hacker. Still, we did uncover a surprisingly clever chain of coincidences behind all three clues.
+
+Let’s start with the mysterious 3:14 AM math quiz. When our tech coordinator checked the EduTrack server logs, he discovered a software bug from Sunday night’s automatic update: the app briefly reset its display clock to UTC (Coordinated Universal Time), which runs seven hours ahead of our local time. That means Leo actually submitted his algebra quiz at 8:14 PM on Tuesday evening—right before your Wi-Fi curfew! (And yes, the 98% score is genuinely his; I verified his scratch work with his math teacher.)
+
+As for the mystery PDF signed “K.V.” and the unfamiliar guardian email (vance.home@mail.ca), that turned into a real detective story. Our IP tracker showed the history file was uploaded from school-issued loaner tablet #19 rather than a home network. When I checked the media lab’s clipboard, I realized that both Leo and a Grade 11 student named Kira Vance checked out identical loaner tablets after school on Monday—and their protective black cases were completely unmarked. During the 4:00 PM fire drill, they set their tablets on the same hallway bench and (8) ______!
+
+So when Kira opened her borrowed tablet at home to upload her senior history essay (“K.V.”), she was actually still signed into Leo’s auto-saved EduTrack session—and when her mother tried to pair her own phone to track Kira’s assignments, the guardian request (9) ______ in your inbox.
+
+Here’s how we’re fixing everything right away:
+
+Tomorrow morning (Thursday, November 19), please have Leo bring loaner tablet #19 to the main office before first bell so we can swap it back with Kira and (10) ______ both cached logins.
+
+Our IT team has already manually cancelled the pending co-guardian request and is pushing out a patch tonight to restore the correct local time zone across all parent accounts.
+
+Moving forward, we’re adding color-coded ID stickers to every loaner tablet and turning off the “stay logged in” option on shared devices.
+
+Thanks again for investigating so carefully—you actually helped us catch the time-zone glitch before any other parents (11) ______! Please let me know if Leo’s account looks completely normal on your end tomorrow afternoon.
+
+Warm regards,
+David Chen
+Vice Principal
+Cedarbrook Middle & High School
+(403) 555-0141`,
   questions: [
     {
-      q: "According to psychological analysis, glossophobia primarily stems from:",
+      q: "1. What is the main purpose of Hannah’s email?",
       options: [
-        "An exaggerated apprehension of negative peer evaluation.",
-        "A fundamental lack of subject matter comprehension.",
-        "A physiological inability to regulate speech cadence.",
-        "An inherent aversion to large physical venues."
+        "To ask the school to upgrade her basement Wi-Fi router",
+        "To report suspicious account activity and request an investigation",
+        "To complain that Leo’s math quiz was graded unfairly",
+        "To permanently withdraw Leo from Cedarbrook Middle & High School"
+      ],
+      correct: 1
+    },
+    {
+      q: "2. Why does Hannah find the 3:14 AM quiz submission impossible?",
+      options: [
+        "Leo had already finished the algebra quiz in class that morning",
+        "The school district blocks logins after midnight",
+        "The home internet is unplugged at 10:00 PM and Leo’s phone is left downstairs",
+        "Leo forgot his password and could not log in all week"
+      ],
+      correct: 2
+    },
+    {
+      q: "3. What was unusual about the “Submitted” history PDF in Leo’s account?",
+      options: [
+        "It was completely blank and had no filename",
+        "It covered an advanced topic and listed unfamiliar author initials (“K.V.”)",
+        "It was written in a language Leo does not speak",
+        "It had already been deleted by the history teacher"
+      ],
+      correct: 1
+    },
+    {
+      q: "4. What happened after Hannah declined the unfamiliar co-guardian request and changed Leo’s password?",
+      options: [
+        "The hacker locked her out of the account",
+        "The school automatically suspended Leo’s profile",
+        "The app still showed a second device as “pending verification”",
+        "She received a phone call from vance.home@mail.ca"
+      ],
+      correct: 2
+    },
+    {
+      q: "5. What does Hannah want Leo to do until the IT department investigates?",
+      options: [
+        "Switch to a different homework app on his phone",
+        "Submit paper assignments instead of using EduTrack Pro",
+        "Retake his Grade 7 algebra quiz in person",
+        "Share his account with his study group for monitoring"
+      ],
+      correct: 1
+    },
+    {
+      q: "6. The phrase \"has been compromised\" in paragraph 1 is closest in meaning to:",
+      options: [
+        "Has become slower than usual",
+        "Has been hacked or had its security breached",
+        "Has been updated to a newer version",
+        "Has been replaced with a paper system"
+      ],
+      correct: 1
+    },
+    {
+      q: "7. ...and I’m relieved to say there has been (7) ______ or outside hacker.",
+      options: [
+        "a major outage",
+        "no data breach",
+        "a stolen tablet",
+        "an unpaid fee"
+      ],
+      correct: 1
+    },
+    {
+      q: "8. During the 4:00 PM fire drill, they set their tablets on the same hallway bench and (8) ______!",
+      options: [
+        "accidentally swapped them",
+        "left them outside",
+        "dropped them down the stairs",
+        "turned them in early"
       ],
       correct: 0
     },
     {
-      q: "In contrast to a speaker's self-conscious perceptions, most audience members are:",
+      q: "9. ...the guardian request (9) ______ in your inbox.",
       options: [
-        "Predominantly attentive to the core substance of the presentation.",
-        "Actively searching for minor verbal and non-verbal errors.",
-        "Indifferent to the speaker's overall communicative goal.",
-        "Primarily focused on assessing the speaker's visual presence."
+        "got lost",
+        "landed straight",
+        "was deleted",
+        "remained hidden"
       ],
-      correct: 0
+      correct: 1
     },
     {
-      q: "Self-recording during trial runs serves as an effective diagnostic tool because it:",
+      q: "10. ...so we can swap it back with Kira and (10) ______ both cached logins.",
       options: [
-        "Exposes unconscious behavioral mannerisms requiring correction.",
-        "Eliminates the necessity for advance content preparation.",
-        "Guarantees absolute immunity from physiological anxiety.",
-        "Ensures total audience agreement with the presentation thesis."
+        "copy",
+        "wipe",
+        "share",
+        "print"
       ],
-      correct: 0
+      correct: 1
     },
     {
-      q: "In paragraph three, the term 'rehearsing' is synonymous with:",
+      q: "11. ...you actually helped us catch the time-zone glitch before any other parents (11) ______!",
       options: [
-        "Systematically practicing prior to the actual delivery",
-        "Memorizing a text verbatim without understanding",
-        "Spontaneously improvising key arguments on stage",
-        "Critiquing another speaker's performance"
+        "celebrated",
+        "panicked",
+        "registered",
+        "graduated"
       ],
-      correct: 0
-    },
-    {
-      q: "Seasoned public speakers differ from inexperienced ones primarily in their ability to:",
-      options: [
-        "Channel nervous arousal productively to enhance delivery dynamism.",
-        "Eradicate all traces of autonomic anxiety before speaking.",
-        "Deliver complex lectures without prior preparation.",
-        "Avoid engaging directly with audience members."
-      ],
-      correct: 0
-    },
-    {
-      q: "What can be inferred about the role of audience interaction techniques, such as opening questions?",
-      options: [
-        "They serve to reduce psychological distance between the speaker and the audience.",
-        "They are designed to test the audience's baseline knowledge.",
-        "They function as a tactic to prolong presentation length.",
-        "They force listeners to take over the speaking responsibility."
-      ],
-      correct: 0
+      correct: 1
     }
   ]
 },
